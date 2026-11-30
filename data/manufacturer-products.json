@@ -579,10 +579,16 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-11-23T13:21:21.267488+00:00"
+    "fetchedAt": "2026-11-30T14:06:02.482859+00:00"
   },
   "yamasa": {
     "products": [
+      {
+        "name": "スマスロプレイボーイ Trigger Edition",
+        "url": "https://yamasa-next.co.jp/slot/pbte/",
+        "modelNames": [],
+        "evidenceUrl": "https://yamasa-next.co.jp/slots"
+      },
       {
         "name": "スマスロモンキーターンRED",
         "url": "https://yamasa-next.co.jp/slot/mktrd/",
@@ -635,7 +641,7 @@
         "name": "スマスロニューパルサーBT",
         "url": "https://yamasa-next.co.jp/slot/bbtnpbt/",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2"
       },
       {
         "name": "スマスロ アイドルマスター ミリオンライブ！ ネクストプロローグ",
@@ -687,9 +693,9 @@
       },
       {
         "name": "スマスロキン肉マン～7人の悪魔超人編～",
-        "url": "https://yamasa-next.co.jp/slots?paged=2",
+        "url": "https://yamasa-next.co.jp/slots?paged=3",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=3"
       },
       {
         "name": "パチスロナイツ",
@@ -741,9 +747,9 @@
       },
       {
         "name": "パチスロ ゼーガペイン2",
-        "url": "https://yamasa-next.co.jp/slots?paged=3",
+        "url": "https://yamasa-next.co.jp/slots?paged=4",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=3"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=4"
       },
       {
         "name": "パチスロ TIGER & BUNNY SP",
@@ -795,9 +801,9 @@
       },
       {
         "name": "パチスロ ゴッドイーター ジ・アニメーション",
-        "url": "https://yamasa-next.co.jp/slots?paged=4",
+        "url": "https://yamasa-next.co.jp/slots?paged=5",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=4"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=5"
       },
       {
         "name": "パチスロ学園黙示録ハイスクール・オブ・ザ・デッド ゴールド",
@@ -849,9 +855,9 @@
       },
       {
         "name": "ニューパルサーDX 〜チェリーバージョン〜",
-        "url": "https://yamasa-next.co.jp/slots?paged=5",
+        "url": "https://yamasa-next.co.jp/slots?paged=6",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=5"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=6"
       },
       {
         "name": "スーパーリノXX",
@@ -903,9 +909,9 @@
       },
       {
         "name": "パチスロ セイクリッドセブン",
-        "url": "https://yamasa-next.co.jp/slots?paged=6",
+        "url": "https://yamasa-next.co.jp/slots?paged=7",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=6"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=7"
       },
       {
         "name": "燃えよ！功夫淑女ドラゴン",
@@ -957,9 +963,9 @@
       },
       {
         "name": "スーパープラネットデラックス",
-        "url": "https://yamasa-next.co.jp/slots?paged=7",
+        "url": "https://yamasa-next.co.jp/slots?paged=8",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=7"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=8"
       },
       {
         "name": "ナイツ2",
@@ -1011,9 +1017,9 @@
       },
       {
         "name": "押し順ケロルン",
-        "url": "https://yamasa-next.co.jp/slots?paged=8",
+        "url": "https://yamasa-next.co.jp/slots?paged=9",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=8"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=9"
       },
       {
         "name": "パチスロ ゴッドイーター",
@@ -1067,7 +1073,7 @@
         "name": "パチスロ ゼーガペイン",
         "url": "https://yamasa-next.co.jp/model_zep/",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=9"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=10"
       },
       {
         "name": "キャプテンパルサー",
@@ -1121,7 +1127,7 @@
         "name": "パチスロ銀河鉄道999",
         "url": "https://yamasa-next.co.jp/model_gt9/",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=10"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=11"
       },
       {
         "name": "パチスロ鉄拳２ｎｄ",
@@ -1173,9 +1179,9 @@
       },
       {
         "name": "燃えよ！功夫大戦",
-        "url": "https://yamasa-next.co.jp/slots?paged=11",
+        "url": "https://yamasa-next.co.jp/slots?paged=12",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=11"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=12"
       },
       {
         "name": "パチスロ戦国無双～猛将伝～",
@@ -1229,7 +1235,7 @@
         "name": "リノNo.5",
         "url": "https://yamasa-next.co.jp/model_rn5/",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=12"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=13"
       },
       {
         "name": "パチスロ「機動戦士ガンダムⅢ～めぐりあい宇宙編～」",
@@ -1283,7 +1289,7 @@
         "name": "ニューパルサーエボリューション",
         "url": "https://yamasa-next.co.jp/model_npe/",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=13"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=14"
       },
       {
         "name": "パチスロ「キン肉マン」",
@@ -1335,9 +1341,9 @@
       },
       {
         "name": "ネオフルーツチャンス",
-        "url": "https://yamasa-next.co.jp/slots?paged=14",
+        "url": "https://yamasa-next.co.jp/slots?paged=15",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=14"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=15"
       },
       {
         "name": "鉄拳X",
@@ -1389,9 +1395,9 @@
       },
       {
         "name": "祭の達人",
-        "url": "https://yamasa-next.co.jp/slots?paged=15",
+        "url": "https://yamasa-next.co.jp/slots?paged=16",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=15"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=16"
       },
       {
         "name": "ネオファラオゼッツ",
@@ -1443,9 +1449,9 @@
       },
       {
         "name": "ワイルドウルフ",
-        "url": "https://yamasa-next.co.jp/slots?paged=16",
+        "url": "https://yamasa-next.co.jp/slots?paged=17",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=16"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=17"
       },
       {
         "name": "メガマックスR",
@@ -1497,9 +1503,9 @@
       },
       {
         "name": "エムブイピー-30",
-        "url": "https://yamasa-next.co.jp/slots?paged=17",
+        "url": "https://yamasa-next.co.jp/slots?paged=18",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=17"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=18"
       },
       {
         "name": "ペンギンパラダイス",
@@ -1551,9 +1557,9 @@
       },
       {
         "name": "ウルマ-30",
-        "url": "https://yamasa-next.co.jp/slots?paged=18",
+        "url": "https://yamasa-next.co.jp/slots?paged=19",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=18"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=19"
       },
       {
         "name": "カンフーレツデン",
@@ -1605,9 +1611,9 @@
       },
       {
         "name": "ナイツ",
-        "url": "https://yamasa-next.co.jp/slots?paged=19",
+        "url": "https://yamasa-next.co.jp/slots?paged=20",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=19"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=20"
       },
       {
         "name": "キュロゴス",
@@ -1659,9 +1665,9 @@
       },
       {
         "name": "アラベスクR",
-        "url": "https://yamasa-next.co.jp/slots?paged=20",
+        "url": "https://yamasa-next.co.jp/slots?paged=21",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=20"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=21"
       },
       {
         "name": "カンフーレディ",
@@ -1713,9 +1719,9 @@
       },
       {
         "name": "ビーバーX",
-        "url": "https://yamasa-next.co.jp/slots?paged=21",
+        "url": "https://yamasa-next.co.jp/slots?paged=22",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=21"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=22"
       },
       {
         "name": "イプシロンR",
@@ -1769,7 +1775,7 @@
         "name": "ドクターエー7",
         "url": "https://yamasa-next.co.jp/model_dra7/",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=22"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=23"
       },
       {
         "name": "アストロライナー7",
@@ -1821,9 +1827,9 @@
       },
       {
         "name": "ソンナカバナ",
-        "url": "https://yamasa-next.co.jp/slots?paged=23",
+        "url": "https://yamasa-next.co.jp/slots?paged=24",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=23"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=24"
       },
       {
         "name": "タムタムR",
@@ -1875,9 +1881,9 @@
       },
       {
         "name": "ダイバーズXX",
-        "url": "https://yamasa-next.co.jp/slots?paged=24",
+        "url": "https://yamasa-next.co.jp/slots?paged=25",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=24"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=25"
       },
       {
         "name": "ニューパルサー",
@@ -1929,13 +1935,13 @@
       },
       {
         "name": "パチスロ パルサー",
-        "url": "https://yamasa-next.co.jp/slots?paged=25",
+        "url": "https://yamasa-next.co.jp/slots?paged=26",
         "modelNames": [],
-        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=25"
+        "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=26"
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-11-23T13:21:46.796095+00:00"
+    "fetchedAt": "2026-11-30T14:06:28.879516+00:00"
   },
   "sammy": {
     "products": [
@@ -5001,7 +5007,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-11-23T13:21:50.071408+00:00"
+    "fetchedAt": "2026-11-30T14:06:32.590996+00:00"
   },
   "bellco": {
     "products": [
@@ -5197,6 +5203,6 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-11-23T13:21:52.608435+00:00"
+    "fetchedAt": "2026-11-30T14:06:35.381797+00:00"
   }
 }
