@@ -579,7 +579,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-11-30T14:06:02.482859+00:00"
+    "fetchedAt": "2026-12-07T13:56:54.690578+00:00"
   },
   "yamasa": {
     "products": [
@@ -1941,10 +1941,20 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-11-30T14:06:28.879516+00:00"
+    "fetchedAt": "2026-12-07T13:57:21.265237+00:00"
   },
   "sammy": {
     "products": [
+      {
+        "name": "スマスロ 北斗の拳 激闘",
+        "url": "https://new.sammy.co.jp/japanese/product/pachislot/sp_hok_ke_gekitoh/",
+        "modelNames": [],
+        "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
+        "kind": "pachislot",
+        "makerKeys": [
+          "サミー"
+        ]
+      },
       {
         "name": "A-SLOT+ 開運JAPAN BT",
         "url": "https://new.sammy.co.jp/japanese/product/pachislot/sp_kai_ja/",
@@ -5007,7 +5017,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-11-30T14:06:32.590996+00:00"
+    "fetchedAt": "2026-12-07T13:57:24.503568+00:00"
   },
   "bellco": {
     "products": [
@@ -5203,6 +5213,6 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-11-30T14:06:35.381797+00:00"
+    "fetchedAt": "2026-12-07T13:57:27.528248+00:00"
   }
 }

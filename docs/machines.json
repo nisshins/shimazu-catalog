@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T14:05:57.483641Z",
+  "generatedAt": "2026-12-07T13:56:50.102401Z",
   "source": "福井・静岡・山形県公安委員会 遊技機検定公示",
   "attribution": "出典：福井・静岡・山形県公安委員会の検定公示・メーカー公式製品情報／商品名対応・略称：島図エディター独自補足",
   "license": "公示本文：著作権法13条／独自補足：CC0-1.0",
@@ -25,9 +25,9 @@
       "count": 120
     },
     {
-      "url": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
-      "sha256": "884774220c9936dc7781d8fd47388b2174f27e5fb1406806b79f84b42276d9da",
-      "count": 229
+      "url": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
+      "sha256": "6444c354642567edb6ea54e1ed01cf1af79fcc0758949c01f6f8667b8e75b37b",
+      "count": 240
     },
     {
       "url": "https://www.pref.shizuoka.jp/police/_res/projects/project_police/_page_/002/001/249/20260401-20261031kenteiyugiki.pdf",
@@ -762,6 +762,182 @@
   ],
   "machines": [
     {
+      "id": "notice-ef015682cfb4e7f96a5ad337",
+      "name": "e真・一騎当千~軍神覚醒~HTNS",
+      "reading": "e真・一騎当千~軍神覚醒~HTNS",
+      "manufacturer": "株式会社ディ・ライト",
+      "kind": "pachinko",
+      "noticeKind": "ぱちんこ遊技機",
+      "classificationBasis": "notice",
+      "modelName": "ｅ真・一騎当千～軍神覚醒～ＨＴＮＳ",
+      "aliases": [],
+      "noticeDate": "2026-12-04",
+      "approvalNumber": "611026",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
+      "sourcePage": 12,
+      "nameOrigin": "notice"
+    },
+    {
+      "id": "notice-e76f50ab487fbedfbdf857d1",
+      "name": "eフィーバーかぐや様は告らせたい2",
+      "reading": "eフィーバーかぐや様は告らせたい2",
+      "manufacturer": "株式会社ジェイビー",
+      "kind": "pachinko",
+      "noticeKind": "ぱちんこ遊技機",
+      "classificationBasis": "notice",
+      "modelName": "ｅフィーバーかぐや様は告らせたい２",
+      "aliases": [],
+      "noticeDate": "2026-12-04",
+      "approvalNumber": "6P1182",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
+      "sourcePage": 12,
+      "nameOrigin": "notice"
+    },
+    {
+      "id": "notice-2361a3e32d30df4a95ad2359",
+      "name": "P真・一騎当千~軍神覚醒~LTH-RH",
+      "reading": "P真・一騎当千~軍神覚醒~LTH-RH",
+      "manufacturer": "株式会社ディ・ライト",
+      "kind": "pachinko",
+      "noticeKind": "ぱちんこ遊技機",
+      "classificationBasis": "notice",
+      "modelName": "Ｐ真・一騎当千～軍神覚醒～ＬＴＨ－ＲＨ",
+      "aliases": [],
+      "noticeDate": "2026-12-04",
+      "approvalNumber": "6P0016",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
+      "sourcePage": 12,
+      "nameOrigin": "notice"
+    },
+    {
+      "id": "notice-fbaa5d4010ac107d8a2668f9",
+      "name": "PマジカルハロウィンLTR",
+      "reading": "PマジカルハロウィンLTR",
+      "manufacturer": "株式会社コナミアミューズメント",
+      "kind": "pachinko",
+      "noticeKind": "ぱちんこ遊技機",
+      "classificationBasis": "notice",
+      "modelName": "ＰマジカルハロウィンＬＴＲ",
+      "aliases": [],
+      "noticeDate": "2026-12-04",
+      "approvalNumber": "610423",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
+      "sourcePage": 12,
+      "nameOrigin": "notice"
+    },
+    {
+      "id": "notice-44e5c1ee7c95a9da9e5d27b0",
+      "name": "Lドリスタ サイコロDEパラダイスZF",
+      "reading": "Lドリスタ サイコロDEパラダイスZF",
+      "manufacturer": "株式会社オーゼキ",
+      "kind": "pachislot",
+      "noticeKind": "回胴式遊技機",
+      "classificationBasis": "notice",
+      "modelName": "Ｌドリスタ サイコロＤＥパラダイスＺＦ",
+      "aliases": [],
+      "noticeDate": "2026-12-04",
+      "approvalNumber": "6S0979",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
+      "sourcePage": 12,
+      "nameOrigin": "notice"
+    },
+    {
+      "id": "notice-f29d9663730502fa0852b87f",
+      "name": "Lシュタインズ・ゲートbW",
+      "reading": "Lシュタインズ・ゲートbW",
+      "manufacturer": "株式会社ビスティ",
+      "kind": "pachislot",
+      "noticeKind": "回胴式遊技機",
+      "classificationBasis": "notice",
+      "modelName": "Ｌシュタインズ・ゲートｂＷ",
+      "aliases": [],
+      "noticeDate": "2026-12-04",
+      "approvalNumber": "6S1369",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
+      "sourcePage": 12,
+      "nameOrigin": "notice"
+    },
+    {
+      "id": "notice-a8258714ee0cdd50e95c09ad",
+      "name": "Lウマ娘プリティーダービーKB",
+      "reading": "Lウマ娘プリティーダービーKB",
+      "manufacturer": "京楽産業.株式会社",
+      "kind": "pachislot",
+      "noticeKind": "回胴式遊技機",
+      "classificationBasis": "notice",
+      "modelName": "Ｌウマ娘プリティーダービーＫＢ",
+      "aliases": [],
+      "noticeDate": "2026-12-04",
+      "approvalNumber": "6S1347",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
+      "sourcePage": 12,
+      "nameOrigin": "notice"
+    },
+    {
+      "id": "notice-66637c4eb569ccd6cc1d581a",
+      "name": "LB蒼穹のファフナーEXODUS S",
+      "reading": "LB蒼穹のファフナーEXODUS S",
+      "manufacturer": "株式会社三共",
+      "kind": "pachislot",
+      "noticeKind": "回胴式遊技機",
+      "classificationBasis": "notice",
+      "modelName": "ＬＢ蒼穹のファフナーＥＸＯＤＵＳ Ｓ",
+      "aliases": [],
+      "noticeDate": "2026-12-04",
+      "approvalNumber": "631087",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
+      "sourcePage": 12,
+      "nameOrigin": "notice"
+    },
+    {
+      "id": "notice-62411d71db1506ce909181a0",
+      "name": "LBパチスロ閃乱カグラBT/A6",
+      "reading": "LBパチスロ閃乱カグラBT/A6",
+      "manufacturer": "株式会社オーイズミ・アミュージオ",
+      "kind": "pachislot",
+      "noticeKind": "回胴式遊技機",
+      "classificationBasis": "notice",
+      "modelName": "ＬＢパチスロ閃乱カグラＢＴ／Ａ６",
+      "aliases": [],
+      "noticeDate": "2026-12-04",
+      "approvalNumber": "6S1301",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
+      "sourcePage": 12,
+      "nameOrigin": "notice"
+    },
+    {
+      "id": "notice-913e0ee1bdeab05bb7fe7390",
+      "name": "LBデカハナPC",
+      "reading": "LBデカハナPC",
+      "manufacturer": "株式会社パイオニア",
+      "kind": "pachislot",
+      "noticeKind": "回胴式遊技機",
+      "classificationBasis": "notice",
+      "modelName": "ＬＢデカハナＰＣ",
+      "aliases": [],
+      "noticeDate": "2026-12-04",
+      "approvalNumber": "631073",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
+      "sourcePage": 12,
+      "nameOrigin": "notice"
+    },
+    {
+      "id": "notice-684a4e978dd319106571e5f5",
+      "name": "L/MH9/KD",
+      "reading": "L/MH9/KD",
+      "manufacturer": "株式会社コナミアミューズメント",
+      "kind": "pachislot",
+      "noticeKind": "回胴式遊技機",
+      "classificationBasis": "notice",
+      "modelName": "Ｌ／ＭＨ９／ＫＤ",
+      "aliases": [],
+      "noticeDate": "2026-12-04",
+      "approvalNumber": "631059",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
+      "sourcePage": 12,
+      "nameOrigin": "notice"
+    },
+    {
       "id": "notice-dbff689a807d78d5de193a3c",
       "name": "e無職転生~異世界行ったら本気だす~LM4E",
       "reading": "e無職転生~異世界行ったら本気だす~LM4E",
@@ -773,7 +949,7 @@
       "aliases": [],
       "noticeDate": "2026-11-27",
       "approvalNumber": "6P0825",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 11,
       "nameOrigin": "notice"
     },
@@ -789,7 +965,7 @@
       "aliases": [],
       "noticeDate": "2026-11-27",
       "approvalNumber": "6P1310",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 11,
       "nameOrigin": "notice"
     },
@@ -830,7 +1006,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/tok_re/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -896,22 +1072,6 @@
       "approvalNumber": "610619",
       "sourceUrl": "https://www.pref.yamagata.jp/documents/5667/kenteir081126.pdf",
       "sourcePage": 1,
-      "nameOrigin": "notice"
-    },
-    {
-      "id": "notice-44e5c1ee7c95a9da9e5d27b0",
-      "name": "Lドリスタ サイコロDEパラダイスZF",
-      "reading": "Lドリスタ サイコロDEパラダイスZF",
-      "manufacturer": "株式会社 オーゼキ",
-      "kind": "pachislot",
-      "noticeKind": "回胴式遊技機",
-      "classificationBasis": "notice",
-      "modelName": "Ｌドリスタ サイコロＤＥパラダイスＺＦ",
-      "aliases": [],
-      "noticeDate": "2026-11-26",
-      "approvalNumber": "6S0979",
-      "sourceUrl": "https://www.pref.yamagata.jp/documents/5667/kenteir081126.pdf",
-      "sourcePage": 2,
       "nameOrigin": "notice"
     },
     {
@@ -1038,7 +1198,7 @@
       "aliases": [],
       "noticeDate": "2026-11-13",
       "approvalNumber": "6P1065",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 11,
       "nameOrigin": "notice"
     },
@@ -1054,7 +1214,7 @@
       "aliases": [],
       "noticeDate": "2026-11-13",
       "approvalNumber": "6P1227",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 11,
       "nameOrigin": "notice"
     },
@@ -1070,7 +1230,7 @@
       "aliases": [],
       "noticeDate": "2026-11-13",
       "approvalNumber": "6S1261",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 11,
       "nameOrigin": "notice"
     },
@@ -1086,7 +1246,7 @@
       "aliases": [],
       "noticeDate": "2026-11-13",
       "approvalNumber": "630975",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 11,
       "nameOrigin": "notice"
     },
@@ -1102,7 +1262,7 @@
       "aliases": [],
       "noticeDate": "2026-11-13",
       "approvalNumber": "6S1093",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 11,
       "nameOrigin": "notice"
     },
@@ -1351,7 +1511,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/e_hok_ke_gekito/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -1684,7 +1844,7 @@
         "productUrl": "https://yamasa-next.co.jp/slot/mktrd/",
         "evidenceUrl": "https://yamasa-next.co.jp/slots",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -1741,7 +1901,7 @@
         "productUrl": "https://yamasa-next.co.jp/slot/zgmhm3/",
         "evidenceUrl": "https://yamasa-next.co.jp/slots",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -1757,7 +1917,7 @@
       "aliases": [],
       "noticeDate": "2026-09-18",
       "approvalNumber": "6P0101",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 9,
       "nameOrigin": "notice"
     },
@@ -1773,7 +1933,7 @@
       "aliases": [],
       "noticeDate": "2026-09-18",
       "approvalNumber": "630668",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 9,
       "nameOrigin": "notice"
     },
@@ -1789,7 +1949,7 @@
       "aliases": [],
       "noticeDate": "2026-09-18",
       "approvalNumber": "6S0775",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 9,
       "nameOrigin": "notice"
     },
@@ -1805,7 +1965,7 @@
       "aliases": [],
       "noticeDate": "2026-09-18",
       "approvalNumber": "6S0823",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 9,
       "nameOrigin": "notice"
     },
@@ -1862,7 +2022,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/e_sha_fr/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -1983,7 +2143,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_twi_an_p2/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -1999,7 +2159,7 @@
       "aliases": [],
       "noticeDate": "2026-09-04",
       "approvalNumber": "610769",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 8,
       "nameOrigin": "notice"
     },
@@ -2175,7 +2335,7 @@
       "aliases": [],
       "noticeDate": "2026-08-28",
       "approvalNumber": "3S0885",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 8,
       "nameOrigin": "notice"
     },
@@ -2239,7 +2399,7 @@
       "aliases": [],
       "noticeDate": "2026-08-21",
       "approvalNumber": "511103",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 7,
       "nameOrigin": "notice"
     },
@@ -2255,7 +2415,7 @@
       "aliases": [],
       "noticeDate": "2026-08-21",
       "approvalNumber": "610049",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 8,
       "nameOrigin": "notice"
     },
@@ -2271,7 +2431,7 @@
       "aliases": [],
       "noticeDate": "2026-08-21",
       "approvalNumber": "4P1804",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 8,
       "nameOrigin": "notice"
     },
@@ -2287,7 +2447,7 @@
       "aliases": [],
       "noticeDate": "2026-08-21",
       "approvalNumber": "5S1615",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 7,
       "nameOrigin": "notice"
     },
@@ -2319,7 +2479,7 @@
       "aliases": [],
       "noticeDate": "2026-08-07",
       "approvalNumber": "6P0686",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 7,
       "nameOrigin": "notice"
     },
@@ -2335,7 +2495,7 @@
       "aliases": [],
       "noticeDate": "2026-08-07",
       "approvalNumber": "6P0107",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 7,
       "nameOrigin": "notice"
     },
@@ -2351,7 +2511,7 @@
       "aliases": [],
       "noticeDate": "2026-08-07",
       "approvalNumber": "6P0595",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 7,
       "nameOrigin": "notice"
     },
@@ -2367,7 +2527,7 @@
       "aliases": [],
       "noticeDate": "2026-08-07",
       "approvalNumber": "6S0644",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 7,
       "nameOrigin": "notice"
     },
@@ -2383,7 +2543,7 @@
       "aliases": [],
       "noticeDate": "2026-08-07",
       "approvalNumber": "6S0551",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 7,
       "nameOrigin": "notice"
     },
@@ -2584,7 +2744,7 @@
         "productUrl": "https://yamasa-next.co.jp/slot/prskkm/",
         "evidenceUrl": "https://yamasa-next.co.jp/slots",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -3064,7 +3224,7 @@
       "aliases": [],
       "noticeDate": "2026-06-19",
       "approvalNumber": "6P0169",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 5,
       "nameOrigin": "notice"
     },
@@ -3080,7 +3240,7 @@
       "aliases": [],
       "noticeDate": "2026-06-19",
       "approvalNumber": "6P0190",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 5,
       "nameOrigin": "notice"
     },
@@ -3240,7 +3400,7 @@
       "aliases": [],
       "noticeDate": "2026-05-29",
       "approvalNumber": "610287",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 4,
       "nameOrigin": "notice"
     },
@@ -3256,7 +3416,7 @@
       "aliases": [],
       "noticeDate": "2026-05-29",
       "approvalNumber": "6P0033",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 4,
       "nameOrigin": "notice"
     },
@@ -3272,7 +3432,7 @@
       "aliases": [],
       "noticeDate": "2026-05-29",
       "approvalNumber": "4S1313",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 4,
       "nameOrigin": "notice"
     },
@@ -3288,7 +3448,7 @@
       "aliases": [],
       "noticeDate": "2026-05-29",
       "approvalNumber": "6S0400",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 4,
       "nameOrigin": "manufacturer",
       "manufacturerMatch": {
@@ -3297,7 +3457,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_lyc_re/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -3361,7 +3521,7 @@
       "aliases": [],
       "noticeDate": "2026-05-15",
       "approvalNumber": "6P0012",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 4,
       "nameOrigin": "notice"
     },
@@ -3402,7 +3562,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/e_nan_ta_3/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -3562,7 +3722,7 @@
       "aliases": [],
       "noticeDate": "2026-04-24",
       "approvalNumber": "6P0051",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 4,
       "nameOrigin": "notice"
     },
@@ -3706,7 +3866,7 @@
       "aliases": [],
       "noticeDate": "2026-04-17",
       "approvalNumber": "6P0220",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 4,
       "nameOrigin": "notice"
     },
@@ -3866,7 +4026,7 @@
       "aliases": [],
       "noticeDate": "2026-03-27",
       "approvalNumber": "5S1634",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 3,
       "nameOrigin": "manufacturer",
       "manufacturerMatch": {
@@ -3875,7 +4035,7 @@
         "productUrl": "https://yamasa-next.co.jp/slot/ac2ro/",
         "evidenceUrl": "https://yamasa-next.co.jp/slots",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -3891,7 +4051,7 @@
       "aliases": [],
       "noticeDate": "2026-03-27",
       "approvalNumber": "5S1696",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 3,
       "nameOrigin": "notice"
     },
@@ -4028,7 +4188,7 @@
         "productUrl": "https://www.kitadenshi.co.jp/slot/lotis/",
         "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/lotis/",
         "method": "official-model-pair",
-        "fetchedAt": "2026-11-30T14:06:02.482859+00:00",
+        "fetchedAt": "2026-12-07T13:56:54.690578+00:00",
         "stale": false
       }
     },
@@ -4069,7 +4229,7 @@
         "productUrl": "https://yamasa-next.co.jp/slot/tlkfv/",
         "evidenceUrl": "https://yamasa-next.co.jp/slots",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -4085,7 +4245,7 @@
       "aliases": [],
       "noticeDate": "2026-03-19",
       "approvalNumber": "510747",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 2,
       "nameOrigin": "notice"
     },
@@ -4254,7 +4414,7 @@
         "productUrl": "https://yamasa-next.co.jp/slot/jmngd/",
         "evidenceUrl": "https://yamasa-next.co.jp/slots",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -4286,7 +4446,7 @@
       "aliases": [],
       "noticeDate": "2026-02-13",
       "approvalNumber": "5P1286",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 2,
       "nameOrigin": "notice"
     },
@@ -4302,7 +4462,7 @@
       "aliases": [],
       "noticeDate": "2026-02-13",
       "approvalNumber": "5P1714",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 1,
       "nameOrigin": "notice"
     },
@@ -4318,7 +4478,7 @@
       "aliases": [],
       "noticeDate": "2026-02-13",
       "approvalNumber": "511030",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 2,
       "nameOrigin": "notice"
     },
@@ -4334,7 +4494,7 @@
       "aliases": [],
       "noticeDate": "2026-02-13",
       "approvalNumber": "5P1699",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 2,
       "nameOrigin": "notice"
     },
@@ -4350,7 +4510,7 @@
       "aliases": [],
       "noticeDate": "2026-02-13",
       "approvalNumber": "5S1811",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 2,
       "nameOrigin": "notice"
     },
@@ -4638,7 +4798,7 @@
       "aliases": [],
       "noticeDate": "2026-01-16",
       "approvalNumber": "5P1492",
-      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81127yugikikenteikouji.pdf",
+      "sourceUrl": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji_d/fil/R81204yugikikenteikouji.pdf",
       "sourcePage": 1,
       "nameOrigin": "notice"
     },
@@ -5127,7 +5287,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_kab_ne/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -5155,7 +5315,7 @@
         "productUrl": "https://www.kitadenshi.co.jp/slot/myjuggler6/",
         "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/myjuggler6/",
         "method": "official-model-pair",
-        "fetchedAt": "2026-11-30T14:06:02.482859+00:00",
+        "fetchedAt": "2026-12-07T13:56:54.690578+00:00",
         "stale": false
       }
     },
@@ -5372,7 +5532,7 @@
         "productUrl": "https://yamasa-next.co.jp/slot/tknkoif6/",
         "evidenceUrl": "https://yamasa-next.co.jp/slots",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -5429,7 +5589,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_ko_kid/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -5714,7 +5874,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_hok_ke_tensei/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -5739,7 +5899,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/hok_ke11/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -5940,7 +6100,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/hok_ke11/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -6269,7 +6429,7 @@
         "productUrl": "https://yamasa-next.co.jp/slot/nplnt/",
         "evidenceUrl": "https://yamasa-next.co.jp/slots",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -6650,7 +6810,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_tok_re/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -7283,7 +7443,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/tok_re/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -7436,7 +7596,7 @@
         "productUrl": "https://www.kitadenshi.co.jp/slot/matador3/",
         "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/matador3/",
         "method": "official-model-pair",
-        "fetchedAt": "2026-11-30T14:06:02.482859+00:00",
+        "fetchedAt": "2026-12-07T13:56:54.690578+00:00",
         "stale": false
       }
     },
@@ -7461,7 +7621,7 @@
         "productUrl": "https://yamasa-next.co.jp/slot/bbtnpbt/",
         "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -8190,7 +8350,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/zon_sa/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -8887,7 +9047,7 @@
         "productUrl": "https://yamasa-next.co.jp/slot/spbjck/",
         "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -9088,7 +9248,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/e_sou_ke/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -9561,7 +9721,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_dan_ba/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -10002,7 +10162,7 @@
         "productUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -10459,7 +10619,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/ini_d2nd/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -10500,7 +10660,7 @@
         "productUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -10589,7 +10749,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/bra_ra4/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -11046,7 +11206,7 @@
         "productUrl": "https://yamasa-next.co.jp/slots?paged=2",
         "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -11087,7 +11247,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/hok_ke10/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -11515,7 +11675,7 @@
         "productUrl": "https://www.kitadenshi.co.jp/slot/ultramiraclejuggler/",
         "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/ultramiraclejuggler/",
         "method": "official-model-pair",
-        "fetchedAt": "2026-11-30T14:06:02.482859+00:00",
+        "fetchedAt": "2026-12-07T13:56:54.690578+00:00",
         "stale": false
       }
     },
@@ -11732,7 +11892,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_hok_mu/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -12349,7 +12509,7 @@
         "productUrl": "https://www.kitadenshi.co.jp/slot/kingcreator30/",
         "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/kingcreator30/",
         "method": "official-model-pair",
-        "fetchedAt": "2026-11-30T14:06:02.482859+00:00",
+        "fetchedAt": "2026-12-07T13:56:54.690578+00:00",
         "stale": false
       }
     },
@@ -12454,7 +12614,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/nan_ta2/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -12495,7 +12655,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/gol_ka/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -12744,7 +12904,7 @@
         "productUrl": "https://yamasa-next.co.jp/slots?paged=2",
         "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -12993,7 +13153,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/dai_ga/ ",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -13521,7 +13681,7 @@
         "productUrl": "https://yamasa-next.co.jp/slots?paged=2",
         "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -13581,7 +13741,7 @@
         "productUrl": "https://www.kitadenshi.co.jp/slot/mrjuggler/",
         "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/mrjuggler/",
         "method": "official-model-pair",
-        "fetchedAt": "2026-11-30T14:06:02.482859+00:00",
+        "fetchedAt": "2026-12-07T13:56:54.690578+00:00",
         "stale": false
       }
     },
@@ -14038,7 +14198,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/fir_dr/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -14287,7 +14447,7 @@
         "productUrl": "https://yamasa-next.co.jp/slots?paged=2",
         "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -15144,7 +15304,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/bra_ra4/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -15492,7 +15652,7 @@
         "productUrl": "https://www.kitadenshi.co.jp/slot/gogojuggler3/",
         "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/gogojuggler3/",
         "method": "official-model-pair",
-        "fetchedAt": "2026-11-30T14:06:02.482859+00:00",
+        "fetchedAt": "2026-12-07T13:56:54.690578+00:00",
         "stale": false
       }
     },
@@ -15533,7 +15693,7 @@
         "productUrl": "https://yamasa-next.co.jp/slots?paged=3",
         "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=3",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -15558,7 +15718,7 @@
         "productUrl": "https://www.kitadenshi.co.jp/slot/myflower2-30/",
         "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/myflower2-30/",
         "method": "official-model-pair",
-        "fetchedAt": "2026-11-30T14:06:02.482859+00:00",
+        "fetchedAt": "2026-12-07T13:56:54.690578+00:00",
         "stale": false
       }
     },
@@ -17318,7 +17478,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/tat_yu/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -17359,7 +17519,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/nan_ta2/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -17560,7 +17720,7 @@
         "productUrl": "https://yamasa-next.co.jp/slots?paged=3",
         "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=3",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -17729,7 +17889,7 @@
         "productUrl": "https://www.kitadenshi.co.jp/slot/happyjugglerv3/",
         "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/happyjugglerv3/",
         "method": "official-model-pair",
-        "fetchedAt": "2026-11-30T14:06:02.482859+00:00",
+        "fetchedAt": "2026-12-07T13:56:54.690578+00:00",
         "stale": false
       }
     },
@@ -18106,7 +18266,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/per_so/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -18131,7 +18291,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/har_bo/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -18492,7 +18652,7 @@
         "productUrl": "https://yamasa-next.co.jp/slots?paged=3",
         "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=3",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -19189,7 +19349,7 @@
         "productUrl": "https://yamasa-next.co.jp/slots?paged=4",
         "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=4",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -19630,7 +19790,7 @@
         "productUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -19719,7 +19879,7 @@
         "productUrl": "https://www.s-bellco.co.jp/products/slot/yama_superjackpot/",
         "evidenceUrl": "https://www.s-bellco.co.jp/products/slot/",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:35.381797+00:00",
+        "fetchedAt": "2026-12-07T13:57:27.528248+00:00",
         "stale": false
       }
     },
@@ -20816,7 +20976,7 @@
         "productUrl": "https://yamasa-next.co.jp/slots?paged=4",
         "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=4",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:28.879516+00:00",
+        "fetchedAt": "2026-12-07T13:57:21.265237+00:00",
         "stale": false
       }
     },
@@ -21113,7 +21273,7 @@
         "productUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -22370,7 +22530,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/codegeass3/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -22859,7 +23019,7 @@
         "productUrl": "https://www.kitadenshi.co.jp/slot/funkyjuggler2/",
         "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/funkyjuggler2/",
         "method": "official-model-pair",
-        "fetchedAt": "2026-11-30T14:06:02.482859+00:00",
+        "fetchedAt": "2026-12-07T13:56:54.690578+00:00",
         "stale": false
       }
     },
@@ -23524,7 +23684,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/ang_be/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -23773,7 +23933,7 @@
         "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/sou_ke_te/",
         "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
         "method": "unique-title-compatible",
-        "fetchedAt": "2026-11-30T14:06:32.590996+00:00",
+        "fetchedAt": "2026-12-07T13:57:24.503568+00:00",
         "stale": false
       }
     },
@@ -24405,8 +24565,8 @@
   "manufacturerMatching": {
     "counts": {
       "matched": 66,
-      "pending": 1372,
-      "total": 1438
+      "pending": 1382,
+      "total": 1448
     },
     "reportUrl": "https://nisshins.github.io/shimazu-catalog/machine-name-match-report.json"
   }
