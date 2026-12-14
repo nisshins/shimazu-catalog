@@ -579,7 +579,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-07T13:56:54.690578+00:00"
+    "fetchedAt": "2026-12-14T19:47:51.076515+00:00"
   },
   "yamasa": {
     "products": [
@@ -1941,7 +1941,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-07T13:57:21.265237+00:00"
+    "fetchedAt": "2026-12-14T19:48:17.507899+00:00"
   },
   "sammy": {
     "products": [
@@ -3303,6 +3303,16 @@
         "kind": "pachislot",
         "makerKeys": [
           "ロデオ"
+        ]
+      },
+      {
+        "name": "e 東京リベンジャーズ NEXT START 99ver.",
+        "url": "https://new.sammy.co.jp/japanese/product/pachinko/e_tok_re_ns99/",
+        "modelNames": [],
+        "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
+        "kind": "pachinko",
+        "makerKeys": [
+          "銀座"
         ]
       },
       {
@@ -5017,7 +5027,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-07T13:57:24.503568+00:00"
+    "fetchedAt": "2026-12-14T19:48:20.361759+00:00"
   },
   "bellco": {
     "products": [
@@ -5213,6 +5223,6 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-07T13:57:27.528248+00:00"
+    "fetchedAt": "2026-12-14T19:48:23.017583+00:00"
   }
 }
