@@ -212,15 +212,20 @@ def build_catalog(groups: list[list[dict]], previous: dict, overrides: list[dict
         for row in group:
             old = merged.get(row["id"])
             if not old or row.get("noticeDate", row.get("examinedOn", "")) >= old.get("noticeDate", old.get("examinedOn", "")):
-                merged[row["id"]] = row
+                # A reissued notice must not erase the last verified display
+                # name hint before the naming pass can retain it on source failure.
+                replacement = row.copy()
+                if old and old.get('manufacturerMatch'):
+                    replacement['manufacturerMatch'] = old['manufacturerMatch'].copy()
+                merged[row["id"]] = replacement
     machines = apply_overrides(list(merged.values()), overrides)
     if not machines or len(machines) > 30_000:
         raise ValueError("Empty or oversized catalog; retaining the last published version")
     machines.sort(key=lambda row: (row.get("noticeDate", row.get("examinedOn", "")), row["name"]), reverse=True)
     return {
         "version": 1, "generatedAt": dt.datetime.now(dt.timezone.utc).isoformat().replace("+00:00", "Z"),
-        "source": "福井・静岡・山形県公安委員会 遊技機検定公示", "attribution": "出典：福井・静岡・山形県公安委員会の検定公示／商品名・略称：島図エディター独自補足",
-        "license": "公示本文：著作権法13条／独自補足：CC0-1.0", "catalogType": "examination-notices",
+        "source": "福井・静岡・山形県公安委員会 遊技機検定公示", "attribution": "参照元：福井・静岡・山形県公安委員会の検定公示／通称・略称には本アプリの補足を含みます。",
+        "license": "第三者の著作物・商標等の利用を許諾するものではありません。", "catalogType": "examination-notices",
         "description": "検定公示に掲載された型式の候補です。発売・現行設置・全国網羅を保証する一覧ではありません。公示日は導入日ではありません。",
         "sourceIndexUrl": INDEX_URL, "sourceIndexes": [{"url": index} for index, _ in SOURCES], "documents": documents, "machines": machines,
     }
@@ -228,6 +233,7 @@ def build_catalog(groups: list[list[dict]], previous: dict, overrides: list[dict
 
 def main() -> None:
     parser = argparse.ArgumentParser()
+    parser.add_argument("--source-index", choices=[index for index, _ in SOURCES], help="Refresh one source independently while retaining existing models")
     parser.add_argument("--output", type=Path, default=Path("docs/machines.json"))
     parser.add_argument("--overrides", type=Path, default=Path("data/machine-name-overrides.json"))
     parser.add_argument("--cache", type=Path, default=Path(".cache/machine-notices"))
@@ -243,6 +249,8 @@ def main() -> None:
     else:
         sources = []
         for index, prefix in SOURCES:
+            if args.source_index and index != args.source_index:
+                continue
             try:
                 robots = download(f"https://{urlsplit(index).netloc}/robots.txt", 1_000_000).decode("utf-8-sig")
             except HTTPError as error:
@@ -274,6 +282,10 @@ def main() -> None:
         groups.append(rows)
         documents.append({"url": url, "sha256": digest, "count": len(rows)})
         print(f"{len(rows)} machine models from {url}")
+    if args.source_index:
+        refreshed_host = urlsplit(args.source_index).netloc
+        documents.extend(document for document in previous.get('documents', [])
+                         if urlsplit(document.get('url', '')).netloc != refreshed_host)
     catalog = build_catalog(groups, previous, overrides, documents)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     temporary = args.output.with_suffix(".tmp")
