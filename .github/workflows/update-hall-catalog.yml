@@ -1,4 +1,4 @@
-name: Update hall catalog
+name: Update hall and machine catalogs
 
 on:
   push:
@@ -7,18 +7,29 @@ on:
     paths:
       - 'docs/index.html'
       - 'docs/privacy.html'
+      - 'docs/terms.html'
       - 'docs/machines.json'
       - 'scripts/build_machine_catalog.py'
       - 'scripts/build_notice_catalog.py'
       - 'scripts/test_notice_catalog.py'
       - 'scripts/match_manufacturer_names.py'
       - 'scripts/test_manufacturer_names.py'
+      - 'scripts/official_products.py'
+      - 'scripts/test_official_products.py'
+      - 'scripts/manufacturer_sources.py'
+      - 'scripts/test_manufacturer_sources.py'
+      - 'scripts/refresh_notice_sources.py'
+      - 'scripts/track_machine_updates.py'
+      - 'scripts/test_machine_updates.py'
       - 'scripts/machine-catalog-requirements.txt'
       - 'data/machine-name-overrides.json'
+      - 'data/manufacturer-products.json'
       - '.github/workflows/update-hall-catalog.yml'
   schedule:
     # Every Monday at 12:23 JST (03:23 UTC).
     - cron: '23 3 * * 1'
+    # Machine discovery/naming also runs on the other days at 12:23 JST.
+    - cron: '23 3 * * 0,2-6'
   workflow_dispatch:
 
 permissions:
@@ -33,6 +44,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
@@ -44,11 +56,17 @@ jobs:
           python-version: '3.12'
 
       - name: Download P-Lens parlor data
+        id: halls_download
+        if: github.event_name != 'schedule' || github.event.schedule == '23 3 * * 1'
+        continue-on-error: true
         run: |
           curl --fail --location --retry 3 --output parlors.jsonl https://parlors.p-lens.jp/parlors.jsonl
           curl --fail --location --retry 3 --output unplaced.jsonl https://parlors.p-lens.jp/unplaced.jsonl
 
       - name: Build app catalog
+        id: halls
+        if: steps.halls_download.outcome == 'success'
+        continue-on-error: true
         run: python scripts/build_hall_catalog.py parlors.jsonl unplaced.jsonl docs/halls.json
 
       - name: Install notice PDF parser
@@ -64,14 +82,24 @@ jobs:
         run: python -m unittest discover -s scripts -p 'test_*.py'
 
       - name: Build machine catalog from official notices
-        run: python scripts/build_notice_catalog.py
+        id: notices
+        continue-on-error: true
+        run: python scripts/refresh_notice_sources.py
 
       - name: Match manufacturer product names
+        id: names
+        continue-on-error: true
         run: python scripts/match_manufacturer_names.py
+
+      - name: Track newly discovered models and later product names
+        run: >-
+          python scripts/track_machine_updates.py
+          --notice-result "${{ steps.notices.outcome }}"
+          --names-result "${{ steps.names.outcome == 'success' && 'success' || 'failure' }}"
 
       - name: Commit updated catalog
         run: |
-          git add docs/halls.json docs/machines.json docs/machine-name-match-report.json data/manufacturer-products.json
+          git add docs/halls.json docs/machines.json docs/machine-name-match-report.json data/manufacturer-products.json data/machine-name-lifecycle.json docs/machine-update-status.json docs/machine-notice-source-status.json
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Update hall and examination machine catalogs'
             git push
@@ -85,3 +113,20 @@ jobs:
 
       - id: deployment
         uses: actions/deploy-pages@v4
+
+      # Publish usable updates first, then surface any failed stage in Actions.
+      # A notice outage must not stop naming models already in the catalog.
+      - name: Report incomplete refresh
+        if: always() && !cancelled()
+        env:
+          HALL_DOWNLOAD_RESULT: ${{ steps.halls_download.outcome }}
+          HALL_BUILD_RESULT: ${{ steps.halls.outcome }}
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          status_file = Path('docs/machine-update-status.json')
+          status = json.loads(status_file.read_text()) if status_file.exists() else {}
+          if not status.get('healthy') or 'failure' in (os.environ['HALL_DOWNLOAD_RESULT'], os.environ['HALL_BUILD_RESULT']):
+              raise SystemExit('Refresh incomplete; see the new-model summary and source status report. Usable updates were retained.')
+          PY
