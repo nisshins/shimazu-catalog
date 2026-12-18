@@ -1,0 +1,21 @@
+{
+  "checkedAt": "2026-12-18T15:15:28.851335+00:00",
+  "sources": [
+    {
+      "url": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji.html",
+      "status": "fresh",
+      "error": null
+    },
+    {
+      "url": "https://www.pref.shizuoka.jp/police/shinse/seikatsu/fueiho/yugiki.html",
+      "status": "fresh",
+      "error": null
+    },
+    {
+      "url": "https://www.pref.yamagata.jp/800028/kensei/police/procedures/kentei-yuugi.html",
+      "status": "fresh",
+      "error": null
+    }
+  ],
+  "healthy": true
+}

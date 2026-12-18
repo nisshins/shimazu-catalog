@@ -579,7 +579,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-18T14:44:23.003438+00:00"
+    "fetchedAt": "2026-12-18T15:15:32.381439+00:00"
   },
   "yamasa": {
     "products": [
@@ -1941,7 +1941,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-18T14:44:49.341656+00:00"
+    "fetchedAt": "2026-12-18T15:15:58.817636+00:00"
   },
   "sammy": {
     "products": [
@@ -5027,7 +5027,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-18T14:44:51.578865+00:00"
+    "fetchedAt": "2026-12-18T15:16:02.643609+00:00"
   },
   "bellco": {
     "products": [
@@ -5223,740 +5223,56 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-18T14:44:53.429304+00:00"
+    "fetchedAt": "2026-12-18T15:16:05.880757+00:00"
   },
   "sankyo": {
     "products": [
       {
-        "name": "eフィーバー炎炎ノ消防隊2 紅丸ver.",
+        "name": "Lパチスロ彼女、お借りします",
         "modelNames": [
-          "ｅフィーバー炎炎ノ消防隊２ＭＳ"
+          "Ｌレンタル彼女ｂＫ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/985/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/985/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "eフィーバー炎炎ノ消防隊2 99ver.",
-        "modelNames": [
-          "ｅＡフィーバー炎炎ノ消防隊２Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/985/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/985/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "パチスロ 蒼穹のファフナー EXODUS",
-        "modelNames": [
-          "Ｓ蒼穹のファフナー ＥＸＯＤＵＳ ｂＡ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/897/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/897/",
+        "url": "https://www.sankyo-fever.jp/collection/1000/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/1000/",
         "kind": "pachislot",
         "makerKeys": [
           "SANKYO"
         ]
       },
       {
-        "name": "eフィーバーキン肉マン",
+        "name": "Ｌパチスロ ゴジラ対エヴァンゲリオン ２",
         "modelNames": [
-          "ｅフィーバーキン肉マン"
+          "Ｌゴジラ対エヴァンゲリオン２Ｓ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/993/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/993/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "シャア専用パチスロ 逆襲の赤い彗星",
-        "modelNames": [
-          "Ｓシャア専用パチスロ 逆襲の赤い彗星Ｇ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/907/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/907/",
+        "url": "https://www.sankyo-fever.jp/collection/1001/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/1001/",
         "kind": "pachislot",
         "makerKeys": [
           "ビスティ"
         ]
       },
       {
-        "name": "L エヴァンゲリオン ～未来への創造～",
+        "name": "eフィーバー妖怪ウォッチ",
         "modelNames": [
-          "Ｌ ＥＶＡＮＧＥＬＩＯＮ・未来への創造ｊＦ"
+          "ｅフィーバー妖怪ウォッチＲ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/950/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/950/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "パチスロ からくりサーカス",
-        "modelNames": [
-          "ＬからくりサーカスＧ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/946/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/946/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "PフィーバータイガーマスクW",
-        "modelNames": [
-          "ＰフィーバータイガーマスクＷ Ｒ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/911/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/911/",
+        "url": "https://www.sankyo-fever.jp/collection/1002/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/1002/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
         ]
       },
       {
-        "name": "PフィーバータイガーマスクW Light ver.",
+        "name": "P羽根BASTARD!! -暗黒の破壊神-",
         "modelNames": [
-          "ＰフィーバータイガーマスクＷ Ｙ"
+          "ＰＨ羽根モノ バスタードＲ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/911/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/911/",
+        "url": "https://www.sankyo-fever.jp/collection/1003/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/1003/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
-        ]
-      },
-      {
-        "name": "ｅ 新世紀エヴァンゲリオン ～はじまりの記憶～",
-        "modelNames": [
-          "ｅ新世紀エヴァンゲリオン１７ はじまりの記憶Ｒ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/989/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/989/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "Ｐ 新世紀エヴァンゲリオン -319 RED-",
-        "modelNames": [
-          "Ｐ新世紀エヴァンゲリオン１７ はじまりの記憶Ｇ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/989/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/989/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "P 宇宙戦艦ヤマト2202 超波動",
-        "modelNames": [
-          "Ｐ宇宙戦艦ヤマト２２０２－３Ｇ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/966/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/966/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "P 宇宙戦艦ヤマト2202 超波動 森雪 199LT ver.",
-        "modelNames": [
-          "Ｐ宇宙戦艦ヤマト２２０２－３ＭＦ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/966/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/966/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "パチスロ アクエリオン ALL STARS",
-        "modelNames": [
-          "ＳアクエリオンＤ Ｒ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/931/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/931/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "新世紀エヴァンゲリオン ～魂の共鳴～",
-        "modelNames": [
-          "Ｓ新世紀エヴァンゲリオン 魂の共鳴Ｎ ｊＧ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/927/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/927/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "モードぱちんこ どらむ☆ヱヴァンゲリヲン GOLD",
-        "modelNames": [
-          "Ｐヱヴァンゲリヲン ドラムＶＥＲ． ＹＲ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/835/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/835/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "e ゴジラ対エヴァンゲリオン セカンドインパクト G 破壊神覚醒",
-        "modelNames": [
-          "ｅゴジラ対エヴァンゲリオン２ｂＡ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/970/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/970/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "ｅ ゴジラ対エヴァンゲリオン2 超デカゴールド",
-        "modelNames": [
-          "ｅゴジラ対エヴァンゲリオン２ＴＲ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/970/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/970/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "Lパチスロ ダンベル何キロ持てる？",
-        "modelNames": [
-          "Ｌダンベル何キロ持てる？Ｘ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/971/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/971/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "パチスロ戦姫絶唱シンフォギア 勇気の歌",
-        "modelNames": [
-          "Ｓ戦姫絶唱シンフォギア 勇気の歌ＮＡＴ Ｇ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/926/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/926/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー蒼穹のファフナー３ EXODUS 超蒼穹3800ver.",
-        "modelNames": [
-          "Ｐ蒼穹のファフナー 超蒼穹３８００Ａ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/930/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/930/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー蒼穹のファフナー3 EXODUS 織姫Light ver.",
-        "modelNames": [
-          "Ｐ蒼穹のファフナー 超蒼穹Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/930/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/930/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "eフィーバーもののがたり",
-        "modelNames": [
-          "ｅフィーバーもののがたりＦ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/988/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/988/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーからくりサーカス2 運命ver.",
-        "modelNames": [
-          "Ｐフィーバーからくりサーカス２Ｔ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/967/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/967/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーからくりサーカス2 Light ver.",
-        "modelNames": [
-          "ＰＡフィーバーからくりサーカス２ＹＦ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/967/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/967/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーゴルゴ13 疾風 ver.",
-        "modelNames": [
-          "Ｐフィーバーゴルゴ１３－２Ｗ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/910/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/910/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーゴルゴ13 疾風マシンガン ver.",
-        "modelNames": [
-          "Ｐフィーバーゴルゴ１３－２"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/910/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/910/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーゴルゴ13 Light ver.",
-        "modelNames": [
-          "Ｐフィーバーゴルゴ１３－２Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/910/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/910/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "PフィーバークィーンⅡ 30th ANNIVERSARY EDITION",
-        "modelNames": [
-          "ＰフィーバークィーンⅡＶ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/947/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/947/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ジェイビー"
-        ]
-      },
-      {
-        "name": "Pフィーバーありふれた職業で世界最強",
-        "modelNames": [
-          "Ｐフィーバーありふれた職業で世界最強Ｒ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/951/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/951/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーありふれた職業で世界最強 Light ver.",
-        "modelNames": [
-          "Ｐフィーバーありふれた職業で世界最強ＹＲ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/951/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/951/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー真花月2 夜桜バージョン",
-        "modelNames": [
-          "Ｐフィーバー真花月２Ｓ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/906/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/906/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー真花月2 夜桜バージョン Light ver.",
-        "modelNames": [
-          "ＰＡフィーバー真花月２Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/906/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/906/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "eフィーバーダンベル何キロ持てる？2",
-        "modelNames": [
-          "ｅフィーバーダンベル何キロ持てる？２Ｆ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/992/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/992/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバードラムゴルゴ13 Light ver.",
-        "modelNames": [
-          "Pドラムゴルゴ13 s Y"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/707/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/707/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "羽根モノ スカイレーサー",
-        "modelNames": [
-          "ＰスカイレーサーＤＸ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/896/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/896/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ジェイビー"
-        ]
-      },
-      {
-        "name": "eフィーバー炎炎ノ消防隊2 シンラver.",
-        "modelNames": [
-          "ｅフィーバー炎炎ノ消防隊２"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/984/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/984/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "eフィーバー炎炎ノ消防隊2 99ver.",
-        "modelNames": [
-          "ｅＡフィーバー炎炎ノ消防隊２Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/984/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/984/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "eフィーバーマクロスフロンティア5",
-        "modelNames": [
-          "ｅフィーバーマクロスフロンティア５Ｖ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/960/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/960/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pゴジラ対エヴァンゲリオン ～G細胞覚醒～",
-        "modelNames": [
-          "Ｐゴジラ対エヴァンゲリオン Ｇ細胞覚醒Ｌ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/937/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/937/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "P ゴジラ対エヴァンゲリオン ～G細胞覚醒～ PREMIUM MODEL",
-        "modelNames": [
-          "Ｐゴジラ対エヴァンゲリオン Ｇ細胞覚醒ＹＲ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/937/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/937/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "P 宇宙戦艦ヤマト 2202 愛の戦士たち",
-        "modelNames": [
-          "Ｐ宇宙戦艦ヤマト２２０２ｂＳ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/921/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/921/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "P宇宙戦艦ヤマト2202 愛の戦士たち Light ver.",
-        "modelNames": [
-          "Ｐ宇宙戦艦ヤマト２２０２bＨ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/921/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/921/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "ｅアサルトリリィ",
-        "modelNames": [
-          "ｅアサルトリリィＺ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/999/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/999/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "Pフィーバーダンジョンに出会いを求めるのは間違っているだろうか2",
-        "modelNames": [
-          "Ｐフィーバーダンまち２Ｎ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/976/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/976/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーダンジョンに出会いを求めるのは間違っているだろうか2 LT-Light ver.",
-        "modelNames": [
-          "ＰＡフィーバーダンまち２ＹＧ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/976/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/976/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "ＬＢパチスロ ヱヴァンゲリヲン ～約束の扉～",
-        "modelNames": [
-          "ＬＢエヴァンゲリオンｓＲ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/983/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/983/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "Pストレートセブン DX",
-        "modelNames": [
-          "ＰストレートセブンＤＸ－Ｈ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/891/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/891/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ジェイビー"
-        ]
-      },
-      {
-        "name": "Pストレートセブン LSJ",
-        "modelNames": [
-          "ＰストレートセブンＬＳＪ－Ｈ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/891/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/891/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ジェイビー"
-        ]
-      },
-      {
-        "name": "PフィーバークィーンⅡ",
-        "modelNames": [
-          "ＰＡフィーバークィーンⅡＹＳ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/995/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/995/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー バイオハザード リベレーションズ2",
-        "modelNames": [
-          "Ｐフィーバーバイオハザード２Ｚ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/901/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/901/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー バイオハザード リベレーションズ2 Light middle ver.",
-        "modelNames": [
-          "Ｐフィーバーバイオハザード２Ｔ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/901/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/901/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー バイオハザード リベレーションズ2 Light ver.",
-        "modelNames": [
-          "ＰＡフィーバーバイオハザード２Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/901/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/901/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Ｌ ゴジラ対エヴァンゲリオン",
-        "modelNames": [
-          "Ｌゴジラ対エヴァンゲリオンｊＡ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/956/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/956/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "Pフィーバーアクエリオン極合体",
-        "modelNames": [
-          "Ｐフィーバーアクエリオン７Ｆ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/940/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/940/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー戦姫絶唱シンフォギア LIGHT VER.",
-        "modelNames": [
-          "Ｐフィーバー戦姫絶唱シンフォギアＹＲ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/917/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/917/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "パチスロ アイドルマスター ミリオンライブ！",
-        "modelNames": [
-          "ＳアイドルマスターＧ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/916/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/916/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "Pフィーバーパワフル",
-        "modelNames": [
-          "ＰＡフィーバーパワフルＲ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/957/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/957/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ジェイビー"
-        ]
-      },
-      {
-        "name": "新世紀エヴァンゲリオン ～シト、新生～",
-        "modelNames": [
-          "Ｐ新世紀エヴァンゲリオン シト、新生Ｇ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/900/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/900/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "新世紀エヴァンゲリオン ～シト、新生～プレミアムモデル",
-        "modelNames": [
-          "Ｐ新世紀エヴァンゲリオン シト、新生Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/900/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/900/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "Ｌパチスロ 機動戦士ガンダムユニコーン 覚醒DRIVE",
-        "modelNames": [
-          "Ｌ機動戦士ガンダムユニコーン２ｊＡ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/994/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/994/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "ビスティ"
         ]
       },
       {
@@ -5984,36 +5300,72 @@
         ]
       },
       {
-        "name": "パチスロ ボンバーパワフル3",
+        "name": "PフィーバーR-18 Honey ver.",
         "modelNames": [
-          "Sボンバーパワフル3 V"
+          "PフィーバーR-18 YG"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/890/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/890/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "eフィーバー彼女、お借りします",
-        "modelNames": [
-          "ｅフィーバー彼女、お借りしますＨ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/982/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/982/",
+        "url": "https://www.sankyo-fever.jp/collection/703/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/703/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
         ]
       },
       {
-        "name": "Pフィーバー彼女、お借りします LT-Light ver.",
+        "name": "PフィーバーアクエリオンW 最終決戦ver.",
         "modelNames": [
-          "Ｐフィーバー彼女、お借りしますＬＲ"
+          "ＰフィーバーアクエリオンＷ Ｚ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/982/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/982/",
+        "url": "https://www.sankyo-fever.jp/collection/705/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/705/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "PフィーバーアクエリオンW 気持ちいい～！ver.",
+        "modelNames": [
+          "ＰフィーバーアクエリオンＷ Ｙ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/705/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/705/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバードラムゴルゴ13 Light ver.",
+        "modelNames": [
+          "Pドラムゴルゴ13 s Y"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/707/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/707/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー バイオハザード リベレーションズ LIGHT VER.",
+        "modelNames": [
+          "Pフィーバー バイオハザード sY"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/708/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/708/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーゴルゴ13 Light ver.",
+        "modelNames": [
+          "Ｐフィーバーゴルゴ１３ｓＹ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/719/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/719/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
@@ -6044,12 +5396,36 @@
         ]
       },
       {
-        "name": "eフィーバー機動戦士ガンダムSEED クライマックス",
+        "name": "Pフィーバーマクロスフロンティア3 Light ver.",
         "modelNames": [
-          "ｅフィーバー機動戦士ガンダムＳＥＥＤ２ｂＦ"
+          "ＰＡフィーバーマクロスフロンティア３Ｙ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/998/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/998/",
+        "url": "https://www.sankyo-fever.jp/collection/722/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/722/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバースーパー戦隊",
+        "modelNames": [
+          "Ｐフィーバースーパー戦隊Ｓ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/723/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/723/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバースーパー戦隊 LIGHT ver.",
+        "modelNames": [
+          "ＰＡフィーバースーパー戦隊Ｙ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/723/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/723/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
@@ -6068,420 +5444,108 @@
         ]
       },
       {
-        "name": "eフィーバーダンジョンに出会いを求めるのは間違っているだろうか2",
+        "name": "モードぱちんこ どらむ☆ヱヴァンゲリヲン GOLD",
         "modelNames": [
-          "ｅフィーバーダンまち２Ｇ"
+          "Ｐヱヴァンゲリヲン ドラムＶＥＲ． ＹＲ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/977/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/977/",
+        "url": "https://www.sankyo-fever.jp/collection/835/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/835/",
         "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "モードぱちんこ ヱヴァンゲリヲン～超覚醒～",
+        "modelNames": [
+          "Ｐヱヴァンゲリヲン～超覚醒～ Ｍ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/836/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/836/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "ヱヴァンゲリヲン～超暴走～",
+        "modelNames": [
+          "Ｐヱヴァンゲリヲン～超覚醒～"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/836/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/836/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "ヱヴァンゲリヲン13 プレミアムモデル",
+        "modelNames": [
+          "ＰＡヱヴァンゲリヲン～超覚醒～ＹＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/836/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/836/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "ヱヴァンゲリヲン13 エクストラモデル",
+        "modelNames": [
+          "ＰＡヱヴァンゲリヲン１３ＥＸ ＹＺ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/836/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/836/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "パチスロ ヱヴァンゲリヲン AT777",
+        "modelNames": [
+          "ＳヱヴァンゲリヲンＡＴ７７７Ｆ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/888/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/888/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "パチスロ ボンバーパワフル3",
+        "modelNames": [
+          "Sボンバーパワフル3 V"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/890/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/890/",
+        "kind": "pachislot",
         "makerKeys": [
           "SANKYO"
         ]
       },
       {
-        "name": "Pフィーバーパワフル",
+        "name": "Pストレートセブン DX",
         "modelNames": [
-          "ＰフィーバーパワフルⅢ－Ｆ"
+          "ＰストレートセブンＤＸ－Ｈ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/920/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/920/",
+        "url": "https://www.sankyo-fever.jp/collection/891/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/891/",
         "kind": "pachinko",
         "makerKeys": [
           "ジェイビー"
         ]
       },
       {
-        "name": "パチスロ 革命機ヴァルヴレイヴ",
+        "name": "Pストレートセブン LSJ",
         "modelNames": [
-          "Ｌ革命機ヴァルヴレイヴＤ"
+          "ＰストレートセブンＬＳＪ－Ｈ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/936/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/936/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Lパチスロ彼女、お借りします",
-        "modelNames": [
-          "Ｌレンタル彼女ｂＫ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/1000/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/1000/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー三国戦騎7500",
-        "modelNames": [
-          "Ｐフィーバー三国戦騎７５００"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/961/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/961/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー革命機ヴァルヴレイヴ2",
-        "modelNames": [
-          "Ｐフィーバー革命機ヴァルヴレイヴ２Ｓ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/919/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/919/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー革命機ヴァルヴレイヴ2 カミツキver.",
-        "modelNames": [
-          "Ｐフィーバー革命機ヴァルヴレイヴ２Ｈ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/919/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/919/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー革命機ヴァルヴレイヴ2 Light ver.",
-        "modelNames": [
-          "Ｐフィーバー革命機ヴァルヴレイヴ２Ｆ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/919/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/919/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーマクロスフロンティア3 Light ver.",
-        "modelNames": [
-          "ＰＡフィーバーマクロスフロンティア３Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/722/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/722/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "ぱちんこ シン・エヴァンゲリオン Type ゲンドウ",
-        "modelNames": [
-          "ｅシン・エヴァンゲリオンＫ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/958/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/958/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "Pフィーバー戦姫絶唱シンフォギア4 199 ver.",
-        "modelNames": [
-          "Ｐフィーバー戦姫絶唱シンフォギア４Ｚ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/974/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/974/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー戦姫絶唱シンフォギア4 Light ver.",
-        "modelNames": [
-          "ＰＡフィーバー戦姫絶唱シンフォギア４ＡＲ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/974/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/974/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー戦姫絶唱シンフォギア4 LT-Light ver.",
-        "modelNames": [
-          "ＰＡフィーバー戦姫絶唱シンフォギア４ＹＳ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/974/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/974/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーマクロスフロンティア4",
-        "modelNames": [
-          "Ｐフィーバーマクロスフロンティア４Ａ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/923/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/923/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーマクロスフロンティア4 88ver.",
-        "modelNames": [
-          "ＰＡフィーバーマクロスフロンティア４Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/923/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/923/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "PフィーバークィーンRUSH",
-        "modelNames": [
-          "ＰフィーバークィーンＲＵＳＨ－Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/935/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/935/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ジェイビー"
-        ]
-      },
-      {
-        "name": "Lパチスロ 戦姫絶唱シンフォギア 正義の歌",
-        "modelNames": [
-          "Ｌ戦姫絶唱シンフォギア 正義の歌ｊＡ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/962/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/962/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "PパトラッシュV RED",
-        "modelNames": [
-          "ＰパトラッシュＪ２－Ｋ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/915/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/915/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ジェイビー"
-        ]
-      },
-      {
-        "name": "PパトラッシュV GREEN",
-        "modelNames": [
-          "ＰパトラッシュＪ２－Ｇ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/915/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/915/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ジェイビー"
-        ]
-      },
-      {
-        "name": "Pフィーバー炎炎ノ消防隊",
-        "modelNames": [
-          "Ｐフィーバー炎炎ノ消防隊Ｇ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/942/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/942/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー炎炎ノ消防隊 Light ver.",
-        "modelNames": [
-          "Ｐフィーバー炎炎ノ消防隊ＹＲ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/942/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/942/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー革命機ヴァルヴレイヴ3",
-        "modelNames": [
-          "Ｐフィーバー革命機ヴァルヴレイヴ３Ｒ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/954/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/954/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー革命機ヴァルヴレイヴ3 Light ver.",
-        "modelNames": [
-          "Ｐフィーバー革命機ヴァルヴレイヴ３Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/954/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/954/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーアクエリオン ALL STARS",
-        "modelNames": [
-          "Ｐフィーバーアクエリオン６ｂＶ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/903/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/903/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーアクエリオン ALL STARS LIGHT ver.",
-        "modelNames": [
-          "ＰＡフィーバーアクエリオン６ｂＹ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/903/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/903/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "eフィーバーうたわれるもの",
-        "modelNames": [
-          "ｅフィーバーうたわれるものＺ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/978/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/978/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Lパチスロ からくりサーカス2",
-        "modelNames": [
-          "Ｌからくりサーカス２ｊＧ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/997/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/997/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーダンベル何キロ持てる？",
-        "modelNames": [
-          "Ｐフィーバーダンベル何キロ持てる？Ｖ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/939/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/939/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーダンベル何キロ持てる？Light ver.",
-        "modelNames": [
-          "ＰＡフィーバーダンベル何キロ持てる？Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/939/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/939/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "鉄拳 極",
-        "modelNames": [
-          "Ｐ鉄拳３"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/893/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/893/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "鉄拳 極 SWEET COMBO VER.",
-        "modelNames": [
-          "ＰＡ鉄拳３Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/893/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/893/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "Ｌパチスロ 機動戦士ガンダムSEED",
-        "modelNames": [
-          "Ｌ機動戦士ガンダムＳＥＥＤ Ｇ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/981/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/981/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "ｅ 東京喰種",
-        "modelNames": [
-          "ｅ東京喰種Ｗ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/980/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/980/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "ｅ 東京喰種 超デカ 超一撃 ver.",
-        "modelNames": [
-          "ｅ東京喰種ＭＷ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/980/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/980/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "P大開王",
-        "modelNames": [
-          "Ｐ大開王Ｘ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/938/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/938/",
+        "url": "https://www.sankyo-fever.jp/collection/891/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/891/",
         "kind": "pachinko",
         "makerKeys": [
           "ジェイビー"
@@ -6524,48 +5588,180 @@
         ]
       },
       {
-        "name": "PフィーバーR-18 Honey ver.",
+        "name": "鉄拳 極",
         "modelNames": [
-          "PフィーバーR-18 YG"
+          "Ｐ鉄拳３"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/703/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/703/",
+        "url": "https://www.sankyo-fever.jp/collection/893/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/893/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "鉄拳 極 SWEET COMBO VER.",
+        "modelNames": [
+          "ＰＡ鉄拳３Ｙ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/893/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/893/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Pフィーバー機動戦士ガンダム 逆襲のシャア",
+        "modelNames": [
+          "Ｐフィーバー機動戦士ガンダム逆襲のシャアＺ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/894/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/894/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
         ]
       },
       {
-        "name": "Pフィーバーうたわれるもの 199ver.",
+        "name": "Pフィーバー機動戦士ガンダム 逆襲のシャア Light ver.",
         "modelNames": [
-          "ＰフィーバーうたわれるものＺ"
+          "ＰＡフィーバー機動戦士ガンダム逆襲のシャアＹ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/979/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/979/",
+        "url": "https://www.sankyo-fever.jp/collection/894/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/894/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
         ]
       },
       {
-        "name": "Pフィーバーうたわれるもの LT-Light ver.",
+        "name": "カードバトルパチスロ ガンダム クロスオーバー",
         "modelNames": [
-          "ＰＡフィーバーうたわれるものＹ"
+          "Ｓ ＧＵＮＤＡＭ Ｘ‐ＯＶＥＲ Ａ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/979/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/979/",
+        "url": "https://www.sankyo-fever.jp/collection/895/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/895/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "羽根モノ スカイレーサー",
+        "modelNames": [
+          "ＰスカイレーサーＤＸ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/896/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/896/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ジェイビー"
+        ]
+      },
+      {
+        "name": "パチスロ 蒼穹のファフナー EXODUS",
+        "modelNames": [
+          "Ｓ蒼穹のファフナー ＥＸＯＤＵＳ ｂＡ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/897/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/897/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバートータル・イクリプス",
+        "modelNames": [
+          "Ｐフィーバートータル・イクリプスＶ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/898/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/898/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
         ]
       },
       {
-        "name": "eフィーバー デッドマウント・デスプレイ 魂神9000",
+        "name": "Pフィーバートータル・イクリプス LIGHT ver.",
         "modelNames": [
-          "ｅフィーバーデッドマウント・デスプレイＴ"
+          "ＰＡフィーバートータル・イクリプスＹ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/996/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/996/",
+        "url": "https://www.sankyo-fever.jp/collection/898/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/898/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "パチスロ トータル・イクリプス2",
+        "modelNames": [
+          "Ｓトータル・イクリプス２Ｒ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/899/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/899/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "新世紀エヴァンゲリオン ～シト、新生～",
+        "modelNames": [
+          "Ｐ新世紀エヴァンゲリオン シト、新生Ｇ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/900/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/900/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "新世紀エヴァンゲリオン ～シト、新生～プレミアムモデル",
+        "modelNames": [
+          "Ｐ新世紀エヴァンゲリオン シト、新生Ｙ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/900/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/900/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Pフィーバー バイオハザード リベレーションズ2",
+        "modelNames": [
+          "Ｐフィーバーバイオハザード２Ｚ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/901/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/901/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー バイオハザード リベレーションズ2 Light middle ver.",
+        "modelNames": [
+          "Ｐフィーバーバイオハザード２Ｔ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/901/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/901/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー バイオハザード リベレーションズ2 Light ver.",
+        "modelNames": [
+          "ＰＡフィーバーバイオハザード２Ｙ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/901/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/901/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
@@ -6584,325 +5780,37 @@
         ]
       },
       {
-        "name": "Lパチスロ マクロスフロンティア4",
+        "name": "Pフィーバーアクエリオン ALL STARS",
         "modelNames": [
-          "Ｌマクロスフロンティア４ｂＡ"
+          "Ｐフィーバーアクエリオン６ｂＶ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/955/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/955/",
+        "url": "https://www.sankyo-fever.jp/collection/903/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/903/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーアクエリオン ALL STARS LIGHT ver.",
+        "modelNames": [
+          "ＰＡフィーバーアクエリオン６ｂＹ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/903/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/903/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "エヴァンゲリオン フェスティバル",
+        "modelNames": [
+          "ＳエヴァンゲリオンフェスティバルＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/904/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/904/",
         "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "パチスロ 炎炎ノ消防隊",
-        "modelNames": [
-          "Ｓ炎炎ノ消防隊ｊＳ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/943/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/943/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Lパチスロ 炎炎ノ消防隊",
-        "modelNames": [
-          "Ｌ炎炎ノ消防隊ｊＧ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/943/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/943/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー アイドルマスター ミリオンライブ！",
-        "modelNames": [
-          "ＰフィーバーアイドルマスターＧ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/914/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/914/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー アイドルマスター ミリオンライブ！39フェスver.",
-        "modelNames": [
-          "Ｐフィーバーアイドルマスター ３９フェス"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/914/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/914/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー アイドルマスター ミリオンライブ！Light ver.",
-        "modelNames": [
-          "ＰＡフィーバーアイドルマスターＹ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/914/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/914/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "eフィーバー機動戦士ガンダムユニコーン 再来<br>-白き一角獣と黒き獅子-",
-        "modelNames": [
-          "ｅフィーバー機動戦士ガンダムユニコーン２ Ｒ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/963/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/963/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーゴルゴ13 Light ver.",
-        "modelNames": [
-          "Ｐフィーバーゴルゴ１３ｓＹ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/719/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/719/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー戦姫絶唱シンフォギア3黄金絶唱",
-        "modelNames": [
-          "Ｐフィーバー戦姫絶唱シンフォギア 黄金絶唱Ｎ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/934/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/934/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー戦姫絶唱シンフォギア3黄金絶唱 Light ver.",
-        "modelNames": [
-          "Ｐフィーバー戦姫絶唱シンフォギア 黄金絶唱ＹＲ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/934/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/934/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー機動戦士ガンダムユニコーン",
-        "modelNames": [
-          "Ｐフィーバー機動戦士ガンダムユニコーンｂ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/922/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/922/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー機動戦士ガンダムユニコーン LIGHT ver.",
-        "modelNames": [
-          "ＰＡフィーバー機動戦士ガンダムユニコーンｂＹ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/922/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/922/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "パチスロ ヱヴァンゲリヲン AT777",
-        "modelNames": [
-          "ＳヱヴァンゲリヲンＡＴ７７７Ｆ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/888/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/888/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "Lパチスロ ありふれた職業で世界最強",
-        "modelNames": [
-          "Ｌありふれた職業で世界最強ｊＡ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/975/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/975/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーマクロスフロンティア5",
-        "modelNames": [
-          "Ｐフィーバーマクロスフロンティア５Ｗ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/959/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/959/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーマクロスフロンティア5 LT-Light ver.",
-        "modelNames": [
-          "Pフィーバーマクロスフロンティア５ＹＳ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/959/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/959/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバースーパー戦隊",
-        "modelNames": [
-          "Ｐフィーバースーパー戦隊Ｓ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/723/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/723/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバースーパー戦隊 LIGHT ver.",
-        "modelNames": [
-          "ＰＡフィーバースーパー戦隊Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/723/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/723/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "パチスロ マクロスデルタ",
-        "modelNames": [
-          "ＳマクロスデルタｊＳ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/918/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/918/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "P コードギアス 反逆のルルーシュ",
-        "modelNames": [
-          "Ｐコードギアス 反逆のルルーシュｂＲ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/913/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/913/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "P コードギアス 反逆のルルーシュ ライトミドル Ver.",
-        "modelNames": [
-          "Ｐコードギアス 反逆のルルーシュｂＦ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/913/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/913/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "P コードギアス 反逆のルルーシュ ライトVer.",
-        "modelNames": [
-          "Ｐコードギアス 反逆のルルーシュｂＡ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/913/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/913/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "P コードギアス 反逆のルルーシュ Rebellion to Re;surrection",
-        "modelNames": [
-          "Ｐコードギアス 反逆のルルーシュ３Ｖ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/944/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/944/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "P コードギアス 反逆のルルーシュ Rebellion to Re;surrection ライト ver.",
-        "modelNames": [
-          "Ｐコードギアス 反逆のルルーシュ３Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/944/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/944/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "ぱちんこ シン・エヴァンゲリオン Type レイ",
-        "modelNames": [
-          "Ｐシン・エヴァンゲリオンＸ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/952/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/952/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "ぱちんこ シン・エヴァンゲリオン 129 LT ver.",
-        "modelNames": [
-          "Ｐシン・エヴァンゲリオンＭＶ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/952/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/952/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "ぱちんこ シン・エヴァンゲリオン PREMIUM MODEL",
-        "modelNames": [
-          "ＰＡシン・エヴァンゲリオンＹ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/952/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/952/",
-        "kind": "pachinko",
         "makerKeys": [
           "ビスティ"
         ]
@@ -6944,87 +5852,51 @@
         ]
       },
       {
-        "name": "Lパチスロ 炎炎ノ消防隊2",
+        "name": "Pフィーバー真花月2 夜桜バージョン",
         "modelNames": [
-          "Ｌ炎炎ノ消防隊２"
+          "Ｐフィーバー真花月２Ｓ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/991/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/991/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバーダンジョンに出会いを求めるのは間違っているだろうか",
-        "modelNames": [
-          "Ｐフィーバーダンまち Ｆ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/929/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/929/",
+        "url": "https://www.sankyo-fever.jp/collection/906/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/906/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
         ]
       },
       {
-        "name": "カードバトルパチスロ ガンダム クロスオーバー",
+        "name": "Pフィーバー真花月2 夜桜バージョン Light ver.",
         "modelNames": [
-          "Ｓ ＧＵＮＤＡＭ Ｘ‐ＯＶＥＲ Ａ"
+          "ＰＡフィーバー真花月２Ｙ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/895/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/895/",
+        "url": "https://www.sankyo-fever.jp/collection/906/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/906/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "シャア専用パチスロ 逆襲の赤い彗星",
+        "modelNames": [
+          "Ｓシャア専用パチスロ 逆襲の赤い彗星Ｇ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/907/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/907/",
         "kind": "pachislot",
         "makerKeys": [
           "ビスティ"
         ]
       },
       {
-        "name": "eフィーバーからくりサーカス2 魔王ver.",
+        "name": "PフィーバークィーンⅡ",
         "modelNames": [
-          "ｅフィーバーからくりサーカス２Ｒ"
+          "ＰフィーバークィーンⅡ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/968/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/968/",
+        "url": "https://www.sankyo-fever.jp/collection/908/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/908/",
         "kind": "pachinko",
         "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Lパチスロ 革命機ヴァルヴレイヴ2",
-        "modelNames": [
-          "Ｌ革命機ヴァルヴレイヴ２ｊＦ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/987/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/987/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー機動戦士ガンダムSEED",
-        "modelNames": [
-          "Ｐフィーバー機動戦士ガンダムＳＥＥＤ Ｓ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/948/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/948/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバー機動戦士ガンダムSEED LT-Light ver.",
-        "modelNames": [
-          "Ｐフィーバー機動戦士ガンダムＳＥＥＤ ＹＺ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/948/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/948/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
+          "ジェイビー"
         ]
       },
       {
@@ -7052,27 +5924,351 @@
         ]
       },
       {
-        "name": "Pフィーバー バイオハザード リベレーションズ LIGHT VER.",
+        "name": "Pフィーバーゴルゴ13 疾風 ver.",
         "modelNames": [
-          "Pフィーバー バイオハザード sY"
+          "Ｐフィーバーゴルゴ１３－２Ｗ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/708/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/708/",
+        "url": "https://www.sankyo-fever.jp/collection/910/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/910/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
         ]
       },
       {
-        "name": "eフィーバー戦姫絶唱シンフォギア4 キャロル ver.",
+        "name": "Pフィーバーゴルゴ13 疾風マシンガン ver.",
         "modelNames": [
-          "ｅフィーバー戦姫絶唱シンフォギア４Ｆ"
+          "Ｐフィーバーゴルゴ１３－２"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/972/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/972/",
+        "url": "https://www.sankyo-fever.jp/collection/910/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/910/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーゴルゴ13 Light ver.",
+        "modelNames": [
+          "Ｐフィーバーゴルゴ１３－２Ｙ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/910/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/910/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "PフィーバータイガーマスクW",
+        "modelNames": [
+          "ＰフィーバータイガーマスクＷ Ｒ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/911/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/911/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "PフィーバータイガーマスクW Light ver.",
+        "modelNames": [
+          "ＰフィーバータイガーマスクＷ Ｙ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/911/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/911/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pスーパーコンビα7500",
+        "modelNames": [
+          "Ｐスーパーコンビα７５００ｊＳ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/912/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/912/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "P コードギアス 反逆のルルーシュ",
+        "modelNames": [
+          "Ｐコードギアス 反逆のルルーシュｂＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/913/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/913/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "P コードギアス 反逆のルルーシュ ライトミドル Ver.",
+        "modelNames": [
+          "Ｐコードギアス 反逆のルルーシュｂＦ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/913/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/913/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "P コードギアス 反逆のルルーシュ ライトVer.",
+        "modelNames": [
+          "Ｐコードギアス 反逆のルルーシュｂＡ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/913/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/913/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Pフィーバー アイドルマスター ミリオンライブ！",
+        "modelNames": [
+          "ＰフィーバーアイドルマスターＧ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/914/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/914/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー アイドルマスター ミリオンライブ！39フェスver.",
+        "modelNames": [
+          "Ｐフィーバーアイドルマスター ３９フェス"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/914/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/914/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー アイドルマスター ミリオンライブ！Light ver.",
+        "modelNames": [
+          "ＰＡフィーバーアイドルマスターＹ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/914/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/914/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "PパトラッシュV RED",
+        "modelNames": [
+          "ＰパトラッシュＪ２－Ｋ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/915/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/915/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ジェイビー"
+        ]
+      },
+      {
+        "name": "PパトラッシュV GREEN",
+        "modelNames": [
+          "ＰパトラッシュＪ２－Ｇ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/915/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/915/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ジェイビー"
+        ]
+      },
+      {
+        "name": "パチスロ アイドルマスター ミリオンライブ！",
+        "modelNames": [
+          "ＳアイドルマスターＧ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/916/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/916/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Pフィーバー戦姫絶唱シンフォギア LIGHT VER.",
+        "modelNames": [
+          "Ｐフィーバー戦姫絶唱シンフォギアＹＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/917/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/917/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "パチスロ マクロスデルタ",
+        "modelNames": [
+          "ＳマクロスデルタｊＳ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/918/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/918/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー革命機ヴァルヴレイヴ2",
+        "modelNames": [
+          "Ｐフィーバー革命機ヴァルヴレイヴ２Ｓ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/919/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/919/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー革命機ヴァルヴレイヴ2 カミツキver.",
+        "modelNames": [
+          "Ｐフィーバー革命機ヴァルヴレイヴ２Ｈ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/919/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/919/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー革命機ヴァルヴレイヴ2 Light ver.",
+        "modelNames": [
+          "Ｐフィーバー革命機ヴァルヴレイヴ２Ｆ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/919/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/919/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーパワフル",
+        "modelNames": [
+          "ＰフィーバーパワフルⅢ－Ｆ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/920/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/920/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ジェイビー"
+        ]
+      },
+      {
+        "name": "P 宇宙戦艦ヤマト 2202 愛の戦士たち",
+        "modelNames": [
+          "Ｐ宇宙戦艦ヤマト２２０２ｂＳ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/921/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/921/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "P宇宙戦艦ヤマト2202 愛の戦士たち Light ver.",
+        "modelNames": [
+          "Ｐ宇宙戦艦ヤマト２２０２bＨ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/921/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/921/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Pフィーバー機動戦士ガンダムユニコーン",
+        "modelNames": [
+          "Ｐフィーバー機動戦士ガンダムユニコーンｂ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/922/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/922/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー機動戦士ガンダムユニコーン LIGHT ver.",
+        "modelNames": [
+          "ＰＡフィーバー機動戦士ガンダムユニコーンｂＹ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/922/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/922/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーマクロスフロンティア4",
+        "modelNames": [
+          "Ｐフィーバーマクロスフロンティア４Ａ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/923/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/923/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーマクロスフロンティア4 88ver.",
+        "modelNames": [
+          "ＰＡフィーバーマクロスフロンティア４Ｙ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/923/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/923/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "P J-RUSH5 HSJ",
+        "modelNames": [
+          "Ｐ Ｊ－ＲＵＳＨ５ ＨＳＪ－Ｓ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/924/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/924/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ジェイビー"
+        ]
+      },
+      {
+        "name": "P J-RUSH5 RSJ",
+        "modelNames": [
+          "Ｐ Ｊ－ＲＵＳＨ５ ＲＳＪ－Ｓ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/924/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/924/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ジェイビー"
         ]
       },
       {
@@ -7112,13 +6308,97 @@
         ]
       },
       {
-        "name": "パチスロ トータル・イクリプス2",
+        "name": "パチスロ戦姫絶唱シンフォギア 勇気の歌",
         "modelNames": [
-          "Ｓトータル・イクリプス２Ｒ"
+          "Ｓ戦姫絶唱シンフォギア 勇気の歌ＮＡＴ Ｇ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/899/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/899/",
+        "url": "https://www.sankyo-fever.jp/collection/926/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/926/",
         "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "新世紀エヴァンゲリオン ～魂の共鳴～",
+        "modelNames": [
+          "Ｓ新世紀エヴァンゲリオン 魂の共鳴Ｎ ｊＧ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/927/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/927/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Pフィーバーダンジョンに出会いを求めるのは間違っているだろうか",
+        "modelNames": [
+          "Ｐフィーバーダンまち Ｆ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/929/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/929/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー蒼穹のファフナー３ EXODUS 超蒼穹3800ver.",
+        "modelNames": [
+          "Ｐ蒼穹のファフナー 超蒼穹３８００Ａ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/930/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/930/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー蒼穹のファフナー3 EXODUS 織姫Light ver.",
+        "modelNames": [
+          "Ｐ蒼穹のファフナー 超蒼穹Ｙ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/930/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/930/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "パチスロ アクエリオン ALL STARS",
+        "modelNames": [
+          "ＳアクエリオンＤ Ｒ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/931/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/931/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "P宇宙戦艦ヤマト2202 -ONLY ONE-",
+        "modelNames": [
+          "Ｐ宇宙戦艦ヤマト２２０２ ＯＮＬＹ ＯＮＥ Ｒ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/932/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/932/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "P宇宙戦艦ヤマト2202 - ONLY ONE - LIGHT Ver.",
+        "modelNames": [
+          "Ｐ宇宙戦艦ヤマト２２０２ ＯＮＬＹ ＯＮＥ ＹＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/932/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/932/",
+        "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
         ]
@@ -7142,6 +6422,498 @@
         ],
         "url": "https://www.sankyo-fever.jp/collection/933/",
         "evidenceUrl": "https://www.sankyo-fever.jp/collection/933/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー戦姫絶唱シンフォギア3黄金絶唱",
+        "modelNames": [
+          "Ｐフィーバー戦姫絶唱シンフォギア 黄金絶唱Ｎ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/934/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/934/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー戦姫絶唱シンフォギア3黄金絶唱 Light ver.",
+        "modelNames": [
+          "Ｐフィーバー戦姫絶唱シンフォギア 黄金絶唱ＹＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/934/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/934/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "PフィーバークィーンRUSH",
+        "modelNames": [
+          "ＰフィーバークィーンＲＵＳＨ－Ｙ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/935/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/935/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ジェイビー"
+        ]
+      },
+      {
+        "name": "パチスロ 革命機ヴァルヴレイヴ",
+        "modelNames": [
+          "Ｌ革命機ヴァルヴレイヴＤ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/936/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/936/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pゴジラ対エヴァンゲリオン ～G細胞覚醒～",
+        "modelNames": [
+          "Ｐゴジラ対エヴァンゲリオン Ｇ細胞覚醒Ｌ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/937/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/937/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "P ゴジラ対エヴァンゲリオン ～G細胞覚醒～ PREMIUM MODEL",
+        "modelNames": [
+          "Ｐゴジラ対エヴァンゲリオン Ｇ細胞覚醒ＹＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/937/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/937/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "P大開王",
+        "modelNames": [
+          "Ｐ大開王Ｘ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/938/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/938/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ジェイビー"
+        ]
+      },
+      {
+        "name": "Pフィーバーダンベル何キロ持てる？",
+        "modelNames": [
+          "Ｐフィーバーダンベル何キロ持てる？Ｖ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/939/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/939/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーダンベル何キロ持てる？Light ver.",
+        "modelNames": [
+          "ＰＡフィーバーダンベル何キロ持てる？Ｙ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/939/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/939/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーアクエリオン極合体",
+        "modelNames": [
+          "Ｐフィーバーアクエリオン７Ｆ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/940/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/940/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "パチスロ機動戦士ガンダムユニコーン",
+        "modelNames": [
+          "S機動戦士ガンダムユニコーンｓＦ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/941/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/941/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Pフィーバー炎炎ノ消防隊",
+        "modelNames": [
+          "Ｐフィーバー炎炎ノ消防隊Ｇ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/942/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/942/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー炎炎ノ消防隊 Light ver.",
+        "modelNames": [
+          "Ｐフィーバー炎炎ノ消防隊ＹＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/942/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/942/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "パチスロ 炎炎ノ消防隊",
+        "modelNames": [
+          "Ｓ炎炎ノ消防隊ｊＳ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/943/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/943/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Lパチスロ 炎炎ノ消防隊",
+        "modelNames": [
+          "Ｌ炎炎ノ消防隊ｊＧ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/943/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/943/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバースプラッシュ×スプラッシュ",
+        "modelNames": [
+          "Ｐフィーバースプラッシュ×スプラッシュ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/945/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/945/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "パチスロ からくりサーカス",
+        "modelNames": [
+          "ＬからくりサーカスＧ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/946/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/946/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "PフィーバークィーンⅡ 30th ANNIVERSARY EDITION",
+        "modelNames": [
+          "ＰフィーバークィーンⅡＶ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/947/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/947/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ジェイビー"
+        ]
+      },
+      {
+        "name": "Pフィーバー機動戦士ガンダムSEED",
+        "modelNames": [
+          "Ｐフィーバー機動戦士ガンダムＳＥＥＤ Ｓ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/948/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/948/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー機動戦士ガンダムSEED LT-Light ver.",
+        "modelNames": [
+          "Ｐフィーバー機動戦士ガンダムＳＥＥＤ ＹＺ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/948/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/948/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーかぐや様は告らせたい",
+        "modelNames": [
+          "Ｐフィーバーかぐや様は告らせたいＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/949/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/949/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーかぐや様は告らせたい Light ver.",
+        "modelNames": [
+          "ＰＡフィーバーかぐや様は告らせたいＹＧ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/949/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/949/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "L エヴァンゲリオン ～未来への創造～",
+        "modelNames": [
+          "Ｌ ＥＶＡＮＧＥＬＩＯＮ・未来への創造ｊＦ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/950/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/950/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Pフィーバーありふれた職業で世界最強",
+        "modelNames": [
+          "Ｐフィーバーありふれた職業で世界最強Ｒ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/951/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/951/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーありふれた職業で世界最強 Light ver.",
+        "modelNames": [
+          "Ｐフィーバーありふれた職業で世界最強ＹＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/951/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/951/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "ぱちんこ シン・エヴァンゲリオン Type レイ",
+        "modelNames": [
+          "Ｐシン・エヴァンゲリオンＸ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/952/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/952/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "ぱちんこ シン・エヴァンゲリオン 129 LT ver.",
+        "modelNames": [
+          "Ｐシン・エヴァンゲリオンＭＶ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/952/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/952/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "ぱちんこ シン・エヴァンゲリオン PREMIUM MODEL",
+        "modelNames": [
+          "ＰＡシン・エヴァンゲリオンＹ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/952/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/952/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "スマパチ シン・エヴァンゲリオン Type カヲル",
+        "modelNames": [
+          "ｅシン・エヴァンゲリオンＺ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/953/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/953/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Pフィーバー革命機ヴァルヴレイヴ3",
+        "modelNames": [
+          "Ｐフィーバー革命機ヴァルヴレイヴ３Ｒ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/954/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/954/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー革命機ヴァルヴレイヴ3 Light ver.",
+        "modelNames": [
+          "Ｐフィーバー革命機ヴァルヴレイヴ３Ｙ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/954/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/954/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Lパチスロ マクロスフロンティア4",
+        "modelNames": [
+          "Ｌマクロスフロンティア４ｂＡ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/955/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/955/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Ｌ ゴジラ対エヴァンゲリオン",
+        "modelNames": [
+          "Ｌゴジラ対エヴァンゲリオンｊＡ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/956/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/956/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Pフィーバーパワフル",
+        "modelNames": [
+          "ＰＡフィーバーパワフルＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/957/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/957/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ジェイビー"
+        ]
+      },
+      {
+        "name": "ぱちんこ シン・エヴァンゲリオン Type ゲンドウ",
+        "modelNames": [
+          "ｅシン・エヴァンゲリオンＫ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/958/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/958/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Pフィーバーマクロスフロンティア5",
+        "modelNames": [
+          "Ｐフィーバーマクロスフロンティア５Ｗ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/959/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/959/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーマクロスフロンティア5 LT-Light ver.",
+        "modelNames": [
+          "Pフィーバーマクロスフロンティア５ＹＳ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/959/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/959/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "eフィーバーマクロスフロンティア5",
+        "modelNames": [
+          "ｅフィーバーマクロスフロンティア５Ｖ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/960/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/960/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー三国戦騎7500",
+        "modelNames": [
+          "Ｐフィーバー三国戦騎７５００"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/961/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/961/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Lパチスロ 戦姫絶唱シンフォギア 正義の歌",
+        "modelNames": [
+          "Ｌ戦姫絶唱シンフォギア 正義の歌ｊＡ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/962/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/962/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "eフィーバー機動戦士ガンダムユニコーン 再来<br>-白き一角獣と黒き獅子-",
+        "modelNames": [
+          "ｅフィーバー機動戦士ガンダムユニコーン２ Ｒ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/963/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/963/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
@@ -7196,168 +6968,60 @@
         ]
       },
       {
-        "name": "Pフィーバートータル・イクリプス",
+        "name": "P 宇宙戦艦ヤマト2202 超波動",
         "modelNames": [
-          "Ｐフィーバートータル・イクリプスＶ"
+          "Ｐ宇宙戦艦ヤマト２２０２－３Ｇ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/898/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/898/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pフィーバートータル・イクリプス LIGHT ver.",
-        "modelNames": [
-          "ＰＡフィーバートータル・イクリプスＹ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/898/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/898/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "P宇宙戦艦ヤマト2202 -ONLY ONE-",
-        "modelNames": [
-          "Ｐ宇宙戦艦ヤマト２２０２ ＯＮＬＹ ＯＮＥ Ｒ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/932/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/932/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "P宇宙戦艦ヤマト2202 - ONLY ONE - LIGHT Ver.",
-        "modelNames": [
-          "Ｐ宇宙戦艦ヤマト２２０２ ＯＮＬＹ ＯＮＥ ＹＲ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/932/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/932/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "P J-RUSH5 HSJ",
-        "modelNames": [
-          "Ｐ Ｊ－ＲＵＳＨ５ ＨＳＪ－Ｓ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/924/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/924/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ジェイビー"
-        ]
-      },
-      {
-        "name": "P J-RUSH5 RSJ",
-        "modelNames": [
-          "Ｐ Ｊ－ＲＵＳＨ５ ＲＳＪ－Ｓ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/924/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/924/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ジェイビー"
-        ]
-      },
-      {
-        "name": "Ｌパチスロ シン・エヴァンゲリオン",
-        "modelNames": [
-          "Ｌシン・エヴァンゲリオン"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/973/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/973/",
-        "kind": "pachislot",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "モードぱちんこ ヱヴァンゲリヲン～超覚醒～",
-        "modelNames": [
-          "Ｐヱヴァンゲリヲン～超覚醒～ Ｍ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/836/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/836/",
+        "url": "https://www.sankyo-fever.jp/collection/966/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/966/",
         "kind": "pachinko",
         "makerKeys": [
           "ビスティ"
         ]
       },
       {
-        "name": "ヱヴァンゲリヲン～超暴走～",
+        "name": "P 宇宙戦艦ヤマト2202 超波動 森雪 199LT ver.",
         "modelNames": [
-          "Ｐヱヴァンゲリヲン～超覚醒～"
+          "Ｐ宇宙戦艦ヤマト２２０２－３ＭＦ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/836/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/836/",
+        "url": "https://www.sankyo-fever.jp/collection/966/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/966/",
         "kind": "pachinko",
         "makerKeys": [
           "ビスティ"
         ]
       },
       {
-        "name": "ヱヴァンゲリヲン13 プレミアムモデル",
+        "name": "Pフィーバーからくりサーカス2 運命ver.",
         "modelNames": [
-          "ＰＡヱヴァンゲリヲン～超覚醒～ＹＲ"
+          "Ｐフィーバーからくりサーカス２Ｔ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/836/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/836/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "ヱヴァンゲリヲン13 エクストラモデル",
-        "modelNames": [
-          "ＰＡヱヴァンゲリヲン１３ＥＸ ＹＺ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/836/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/836/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ビスティ"
-        ]
-      },
-      {
-        "name": "PフィーバークィーンⅡ",
-        "modelNames": [
-          "ＰフィーバークィーンⅡ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/908/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/908/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "ジェイビー"
-        ]
-      },
-      {
-        "name": "Pフィーバーかぐや様は告らせたい",
-        "modelNames": [
-          "Ｐフィーバーかぐや様は告らせたいＲ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/949/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/949/",
+        "url": "https://www.sankyo-fever.jp/collection/967/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/967/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
         ]
       },
       {
-        "name": "Pフィーバーかぐや様は告らせたい Light ver.",
+        "name": "Pフィーバーからくりサーカス2 Light ver.",
         "modelNames": [
-          "ＰＡフィーバーかぐや様は告らせたいＹＧ"
+          "ＰＡフィーバーからくりサーカス２ＹＦ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/949/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/949/",
+        "url": "https://www.sankyo-fever.jp/collection/967/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/967/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "eフィーバーからくりサーカス2 魔王ver.",
+        "modelNames": [
+          "ｅフィーバーからくりサーカス２Ｒ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/968/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/968/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
@@ -7388,6 +7052,282 @@
         ]
       },
       {
+        "name": "e ゴジラ対エヴァンゲリオン セカンドインパクト G 破壊神覚醒",
+        "modelNames": [
+          "ｅゴジラ対エヴァンゲリオン２ｂＡ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/970/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/970/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "ｅ ゴジラ対エヴァンゲリオン2 超デカゴールド",
+        "modelNames": [
+          "ｅゴジラ対エヴァンゲリオン２ＴＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/970/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/970/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Lパチスロ ダンベル何キロ持てる？",
+        "modelNames": [
+          "Ｌダンベル何キロ持てる？Ｘ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/971/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/971/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "eフィーバー戦姫絶唱シンフォギア4 キャロル ver.",
+        "modelNames": [
+          "ｅフィーバー戦姫絶唱シンフォギア４Ｆ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/972/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/972/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Ｌパチスロ シン・エヴァンゲリオン",
+        "modelNames": [
+          "Ｌシン・エヴァンゲリオン"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/973/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/973/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Pフィーバー戦姫絶唱シンフォギア4 199 ver.",
+        "modelNames": [
+          "Ｐフィーバー戦姫絶唱シンフォギア４Ｚ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/974/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/974/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー戦姫絶唱シンフォギア4 Light ver.",
+        "modelNames": [
+          "ＰＡフィーバー戦姫絶唱シンフォギア４ＡＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/974/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/974/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー戦姫絶唱シンフォギア4 LT-Light ver.",
+        "modelNames": [
+          "ＰＡフィーバー戦姫絶唱シンフォギア４ＹＳ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/974/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/974/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Lパチスロ ありふれた職業で世界最強",
+        "modelNames": [
+          "Ｌありふれた職業で世界最強ｊＡ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/975/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/975/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーダンジョンに出会いを求めるのは間違っているだろうか2",
+        "modelNames": [
+          "Ｐフィーバーダンまち２Ｎ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/976/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/976/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーダンジョンに出会いを求めるのは間違っているだろうか2 LT-Light ver.",
+        "modelNames": [
+          "ＰＡフィーバーダンまち２ＹＧ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/976/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/976/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "eフィーバーダンジョンに出会いを求めるのは間違っているだろうか2",
+        "modelNames": [
+          "ｅフィーバーダンまち２Ｇ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/977/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/977/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "eフィーバーうたわれるもの",
+        "modelNames": [
+          "ｅフィーバーうたわれるものＺ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/978/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/978/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーうたわれるもの 199ver.",
+        "modelNames": [
+          "ＰフィーバーうたわれるものＺ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/979/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/979/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバーうたわれるもの LT-Light ver.",
+        "modelNames": [
+          "ＰＡフィーバーうたわれるものＹ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/979/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/979/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "ｅ 東京喰種",
+        "modelNames": [
+          "ｅ東京喰種Ｗ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/980/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/980/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "ｅ 東京喰種 超デカ 超一撃 ver.",
+        "modelNames": [
+          "ｅ東京喰種ＭＷ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/980/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/980/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "Ｌパチスロ 機動戦士ガンダムSEED",
+        "modelNames": [
+          "Ｌ機動戦士ガンダムＳＥＥＤ Ｇ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/981/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/981/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "eフィーバー彼女、お借りします",
+        "modelNames": [
+          "ｅフィーバー彼女、お借りしますＨ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/982/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/982/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Pフィーバー彼女、お借りします LT-Light ver.",
+        "modelNames": [
+          "Ｐフィーバー彼女、お借りしますＬＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/982/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/982/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "ＬＢパチスロ ヱヴァンゲリヲン ～約束の扉～",
+        "modelNames": [
+          "ＬＢエヴァンゲリオンｓＲ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/983/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/983/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "ビスティ"
+        ]
+      },
+      {
+        "name": "eフィーバー炎炎ノ消防隊2 紅丸ver.",
+        "modelNames": [
+          "ｅフィーバー炎炎ノ消防隊２ＭＳ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/985/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/985/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "eフィーバー炎炎ノ消防隊2 99ver.",
+        "modelNames": [
+          "ｅＡフィーバー炎炎ノ消防隊２Ｙ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/985/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/985/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
         "name": "eフィーバーブルーロック",
         "modelNames": [
           "ｅフィーバーブルーロックＭＺ"
@@ -7412,51 +7352,51 @@
         ]
       },
       {
-        "name": "Pフィーバー機動戦士ガンダム 逆襲のシャア",
+        "name": "Lパチスロ 革命機ヴァルヴレイヴ2",
         "modelNames": [
-          "Ｐフィーバー機動戦士ガンダム逆襲のシャアＺ"
+          "Ｌ革命機ヴァルヴレイヴ２ｊＦ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/894/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/894/",
+        "url": "https://www.sankyo-fever.jp/collection/987/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/987/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "eフィーバーもののがたり",
+        "modelNames": [
+          "ｅフィーバーもののがたりＦ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/988/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/988/",
         "kind": "pachinko",
         "makerKeys": [
           "SANKYO"
         ]
       },
       {
-        "name": "Pフィーバー機動戦士ガンダム 逆襲のシャア Light ver.",
+        "name": "ｅ 新世紀エヴァンゲリオン ～はじまりの記憶～",
         "modelNames": [
-          "ＰＡフィーバー機動戦士ガンダム逆襲のシャアＹ"
+          "ｅ新世紀エヴァンゲリオン１７ はじまりの記憶Ｒ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/894/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/894/",
+        "url": "https://www.sankyo-fever.jp/collection/989/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/989/",
         "kind": "pachinko",
         "makerKeys": [
-          "SANKYO"
+          "ビスティ"
         ]
       },
       {
-        "name": "PフィーバーアクエリオンW 最終決戦ver.",
+        "name": "Ｐ 新世紀エヴァンゲリオン -319 RED-",
         "modelNames": [
-          "ＰフィーバーアクエリオンＷ Ｚ"
+          "Ｐ新世紀エヴァンゲリオン１７ はじまりの記憶Ｇ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/705/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/705/",
+        "url": "https://www.sankyo-fever.jp/collection/989/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/989/",
         "kind": "pachinko",
         "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "PフィーバーアクエリオンW 気持ちいい～！ver.",
-        "modelNames": [
-          "ＰフィーバーアクエリオンＷ Ｙ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/705/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/705/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
+          "ビスティ"
         ]
       },
       {
@@ -7472,58 +7412,140 @@
         ]
       },
       {
-        "name": "エヴァンゲリオン フェスティバル",
+        "name": "eフィーバーBASTARD!! -暗黒の破壊神- Light ver.",
         "modelNames": [
-          "ＳエヴァンゲリオンフェスティバルＲ"
+          "ｅＡフィーバーバスタードＹ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/904/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/904/",
+        "url": "https://www.sankyo-fever.jp/collection/990/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/990/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Lパチスロ 炎炎ノ消防隊2",
+        "modelNames": [
+          "Ｌ炎炎ノ消防隊２"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/991/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/991/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "eフィーバーダンベル何キロ持てる？2",
+        "modelNames": [
+          "ｅフィーバーダンベル何キロ持てる？２Ｆ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/992/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/992/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "eフィーバーダンベル何キロ持てる？2 77ver.",
+        "modelNames": [
+          "ｅＡフィーバーダンベル何キロ持てる？２ＹＡ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/992/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/992/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "eフィーバーキン肉マン",
+        "modelNames": [
+          "ｅフィーバーキン肉マン"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/993/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/993/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Ｌパチスロ 機動戦士ガンダムユニコーン 覚醒DRIVE",
+        "modelNames": [
+          "Ｌ機動戦士ガンダムユニコーン２ｊＡ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/994/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/994/",
         "kind": "pachislot",
         "makerKeys": [
           "ビスティ"
         ]
       },
       {
-        "name": "スマパチ シン・エヴァンゲリオン Type カヲル",
+        "name": "PフィーバークィーンⅡ",
         "modelNames": [
-          "ｅシン・エヴァンゲリオンＺ"
+          "ＰＡフィーバークィーンⅡＹＳ"
         ],
-        "url": "https://www.sankyo-fever.jp/collection/953/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/953/",
+        "url": "https://www.sankyo-fever.jp/collection/995/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/995/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "eフィーバー デッドマウント・デスプレイ 魂神9000",
+        "modelNames": [
+          "ｅフィーバーデッドマウント・デスプレイＴ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/996/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/996/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "Lパチスロ からくりサーカス2",
+        "modelNames": [
+          "Ｌからくりサーカス２ｊＧ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/997/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/997/",
+        "kind": "pachislot",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "eフィーバー機動戦士ガンダムSEED クライマックス",
+        "modelNames": [
+          "ｅフィーバー機動戦士ガンダムＳＥＥＤ２ｂＦ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/998/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/998/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "ｅアサルトリリィ",
+        "modelNames": [
+          "ｅアサルトリリィＺ"
+        ],
+        "url": "https://www.sankyo-fever.jp/collection/999/",
+        "evidenceUrl": "https://www.sankyo-fever.jp/collection/999/",
         "kind": "pachinko",
         "makerKeys": [
           "ビスティ"
         ]
-      },
-      {
-        "name": "Pフィーバースプラッシュ×スプラッシュ",
-        "modelNames": [
-          "Ｐフィーバースプラッシュ×スプラッシュ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/945/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/945/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
-      },
-      {
-        "name": "Pスーパーコンビα7500",
-        "modelNames": [
-          "Ｐスーパーコンビα７５００ｊＳ"
-        ],
-        "url": "https://www.sankyo-fever.jp/collection/912/",
-        "evidenceUrl": "https://www.sankyo-fever.jp/collection/912/",
-        "kind": "pachinko",
-        "makerKeys": [
-          "SANKYO"
-        ]
       }
     ],
-    "status": "stale",
-    "fetchedAt": "2026-10-28T08:51:04.451296+00:00",
-    "acquisition": "official-browser-verification",
-    "error": "ValueError: SANKYO collection index layout changed"
+    "status": "fresh",
+    "fetchedAt": "2026-12-18T15:18:59.923424+00:00"
   },
   "newgin": {
     "products": [
@@ -9025,7 +9047,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-18T14:44:56.688591+00:00"
+    "fetchedAt": "2026-12-18T15:19:03.673189+00:00"
   },
   "toyomaru": {
     "products": [
@@ -9938,11 +9960,9 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-18T14:45:05.045275+00:00"
+    "fetchedAt": "2026-12-18T15:19:17.520514+00:00"
   },
   "enterrise": {
-    "status": "fresh",
-    "fetchedAt": "2026-12-18T14:48:00.903445+00:00",
     "products": [
       {
         "name": "NEW! スマスロ ドラゴンズドグマ 2",
@@ -10204,7 +10224,9 @@
           "エンターライズ・アデリオン公式製品情報"
         ]
       }
-    ]
+    ],
+    "status": "fresh",
+    "fetchedAt": "2026-12-18T15:19:26.107395+00:00"
   },
   "net": {
     "products": [
@@ -10438,7 +10460,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-18T14:45:16.439256+00:00"
+    "fetchedAt": "2026-12-18T15:19:30.582257+00:00"
   },
   "takao": {
     "products": [
@@ -10764,7 +10786,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-18T14:45:17.649219+00:00"
+    "fetchedAt": "2026-12-18T15:19:32.787200+00:00"
   },
   "maruhon": {
     "products": [
@@ -10990,7 +11012,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-18T14:45:28.893221+00:00"
+    "fetchedAt": "2026-12-18T15:19:45.467873+00:00"
   },
   "nichidenkyo": {
     "products": [
@@ -15946,7 +15968,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-18T14:45:30.258602+00:00"
+    "fetchedAt": "2026-12-18T15:19:48.013429+00:00"
   },
   "nikkoso": {
     "products": [
@@ -21152,6 +21174,6 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-18T14:45:59.804454+00:00"
+    "fetchedAt": "2026-12-18T15:20:39.494022+00:00"
   }
 }
