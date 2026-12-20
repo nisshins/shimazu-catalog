@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T09:31:28.971582+00:00",
+  "checkedAt": "2026-12-20T09:38:39.934720+00:00",
   "bootstrap": false,
   "noticeRefreshSucceeded": true,
   "nameRefreshSucceeded": true,
@@ -11,6 +11,7 @@
     "bellco",
     "sankyo",
     "newgin",
+    "toyomaru",
     "sansei",
     "enterrise",
     "net",
@@ -19,9 +20,7 @@
     "nichidenkyo",
     "nikkoso"
   ],
-  "unavailableSources": [
-    "toyomaru"
-  ],
+  "unavailableSources": [],
   "newModels": [],
   "newlyNamed": [],
   "renamed": [],
@@ -121,16 +120,12 @@
     "notice-cb5dc87c856e81ffac2683fe",
     "notice-d60722964568491fbd1505b7"
   ],
-  "cachedNames": [
-    "notice-4d47b48e52ee00911aa55d05",
-    "notice-3a28506881f3e978483b87e8",
-    "notice-874b0fa3c063b6299fba1cd3"
-  ],
+  "cachedNames": [],
   "counts": {
     "newModels": 0,
     "newlyNamed": 0,
     "renamed": 0,
     "pending": 94,
-    "cachedNames": 3
+    "cachedNames": 0
   }
 }
