@@ -579,7 +579,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-21T10:51:40.722912+00:00"
+    "fetchedAt": "2026-12-21T10:59:33.897746+00:00"
   },
   "yamasa": {
     "products": [
@@ -1941,7 +1941,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-21T10:52:07.143946+00:00"
+    "fetchedAt": "2026-12-21T11:00:00.260693+00:00"
   },
   "sammy": {
     "products": [
@@ -5027,7 +5027,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-21T10:52:10.484251+00:00"
+    "fetchedAt": "2026-12-21T11:00:04.080252+00:00"
   },
   "bellco": {
     "products": [
@@ -5222,8 +5222,9 @@
         ]
       }
     ],
-    "status": "fresh",
-    "fetchedAt": "2026-12-21T10:52:13.597977+00:00"
+    "status": "stale",
+    "fetchedAt": "2026-12-21T10:52:13.597977+00:00",
+    "error": "URLError: <urlopen error timed out>"
   },
   "sankyo": {
     "products": [
@@ -9048,7 +9049,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-21T10:52:17.913020+00:00"
+    "fetchedAt": "2026-12-21T11:00:37.860853+00:00"
   },
   "toyomaru": {
     "products": [
@@ -9444,7 +9445,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-21T10:52:26.669200+00:00"
+    "fetchedAt": "2026-12-21T11:00:46.371563+00:00"
   },
   "sansei": {
     "products": [
@@ -9960,7 +9961,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-21T10:52:35.566122+00:00"
+    "fetchedAt": "2026-12-21T11:00:55.087905+00:00"
   },
   "enterrise": {
     "products": [
@@ -10226,7 +10227,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-21T10:52:44.103548+00:00"
+    "fetchedAt": "2026-12-21T11:01:03.467451+00:00"
   },
   "net": {
     "products": [
@@ -10460,7 +10461,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-21T10:52:48.537264+00:00"
+    "fetchedAt": "2026-12-21T11:01:07.913358+00:00"
   },
   "takao": {
     "products": [
@@ -10786,7 +10787,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-21T10:52:50.471736+00:00"
+    "fetchedAt": "2026-12-21T11:01:09.545275+00:00"
   },
   "maruhon": {
     "products": [
@@ -11011,8 +11012,9 @@
         ]
       }
     ],
-    "status": "fresh",
-    "fetchedAt": "2026-12-21T10:53:03.676373+00:00"
+    "status": "stale",
+    "fetchedAt": "2026-12-21T10:53:03.676373+00:00",
+    "error": "URLError: <urlopen error timed out>"
   },
   "nichidenkyo": {
     "products": [
@@ -15967,8 +15969,9 @@
         "announcedAt": "2010-02-10"
       }
     ],
-    "status": "fresh",
-    "fetchedAt": "2026-12-21T10:53:06.195041+00:00"
+    "status": "stale",
+    "fetchedAt": "2026-12-21T10:53:06.195041+00:00",
+    "error": "URLError: <urlopen error timed out>"
   },
   "nikkoso": {
     "products": [
@@ -21193,7 +21196,8 @@
         ]
       }
     ],
-    "status": "fresh",
-    "fetchedAt": "2026-12-21T10:53:50.453009+00:00"
+    "status": "stale",
+    "fetchedAt": "2026-12-21T10:53:50.453009+00:00",
+    "error": "URLError: <urlopen error timed out>"
   }
 }
