@@ -47,9 +47,12 @@ jobs:
     timeout-minutes: 60
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_first.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A re-run must start from the catalogs committed by the prior attempt.
+          ref: ${{ github.ref }}
 
       - uses: actions/setup-python@v5
         with:
@@ -111,7 +114,17 @@ jobs:
         with:
           path: docs
 
+      - id: deployment_first
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Wait for uploaded Pages artifact metadata
+        if: steps.deployment_first.outcome == 'failure'
+        run: sleep 10
+
       - id: deployment
+        name: Retry Pages deployment after metadata propagation
+        if: steps.deployment_first.outcome == 'failure'
         uses: actions/deploy-pages@v4
 
       # Publish usable updates first, then surface any failed stage in Actions.
