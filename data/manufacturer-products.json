@@ -579,7 +579,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-22T10:28:39.802991+00:00"
+    "fetchedAt": "2026-12-23T10:23:18.473259+00:00"
   },
   "yamasa": {
     "products": [
@@ -1941,7 +1941,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-22T10:29:06.148346+00:00"
+    "fetchedAt": "2026-12-23T10:23:45.631634+00:00"
   },
   "sammy": {
     "products": [
@@ -5027,7 +5027,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-22T10:29:09.019012+00:00"
+    "fetchedAt": "2026-12-23T10:23:48.540857+00:00"
   },
   "bellco": {
     "products": [
@@ -5223,7 +5223,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-22T10:29:11.773255+00:00"
+    "fetchedAt": "2026-12-23T10:23:51.519882+00:00"
   },
   "sankyo": {
     "products": [
@@ -7551,6 +7551,17 @@
   "newgin": {
     "products": [
       {
+        "name": "ｅ義風堂々！！～兼続と慶次～４",
+        "modelNames": [],
+        "url": "https://www.newgin.co.jp/products/gifuu4",
+        "evidenceUrl": "https://www.newgin.co.jp/machine/",
+        "kind": "pachinko",
+        "makerKeys": [
+          "ニューギン"
+        ],
+        "announcedAt": "2027-01-08"
+      },
+      {
         "name": "e花の慶次〜雲のかなたに",
         "modelNames": [],
         "url": "https://www.newgin.co.jp/products/keiji_kumonokanatani",
@@ -9048,7 +9059,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-22T10:29:30.114118+00:00"
+    "fetchedAt": "2026-12-23T10:24:10.582746+00:00"
   },
   "toyomaru": {
     "products": [
@@ -9444,7 +9455,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-22T10:29:38.676275+00:00"
+    "fetchedAt": "2026-12-23T10:24:19.167850+00:00"
   },
   "sansei": {
     "products": [
@@ -9960,7 +9971,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-22T10:29:47.458548+00:00"
+    "fetchedAt": "2026-12-23T10:24:28.741118+00:00"
   },
   "enterrise": {
     "products": [
@@ -10226,7 +10237,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-22T10:29:55.803739+00:00"
+    "fetchedAt": "2026-12-23T10:24:37.746485+00:00"
   },
   "net": {
     "products": [
@@ -10460,7 +10471,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-22T10:30:00.316319+00:00"
+    "fetchedAt": "2026-12-23T10:24:42.247146+00:00"
   },
   "takao": {
     "products": [
@@ -10786,7 +10797,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-22T10:30:02.015067+00:00"
+    "fetchedAt": "2026-12-23T10:24:44.334172+00:00"
   },
   "maruhon": {
     "products": [
@@ -11012,7 +11023,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-22T10:30:13.729006+00:00"
+    "fetchedAt": "2026-12-23T10:24:56.311450+00:00"
   },
   "nichidenkyo": {
     "products": [
@@ -15968,7 +15979,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-22T10:30:15.876929+00:00"
+    "fetchedAt": "2026-12-23T10:24:58.688749+00:00"
   },
   "nikkoso": {
     "products": [
@@ -20393,6 +20404,16 @@
         ]
       },
       {
+        "name": "Lゾン100TE",
+        "url": "https://nikkoso.jp/slot/",
+        "evidenceUrl": "https://nikkoso.jp/slot/",
+        "modelNames": [],
+        "kind": "pachislot",
+        "makerKeys": [
+          "サンスリー"
+        ]
+      },
+      {
         "name": "LB海スロTK",
         "url": "https://nikkoso.jp/slot/",
         "evidenceUrl": "https://nikkoso.jp/slot/",
@@ -20584,8 +20605,8 @@
       },
       {
         "name": "スマスロとある魔術の禁書目録",
-        "url": "https://nikkoso.jp/slot/",
-        "evidenceUrl": "https://nikkoso.jp/slot/",
+        "url": "https://nikkoso.jp/slot/?page2238=2",
+        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=2",
         "modelNames": [],
         "kind": "pachislot",
         "makerKeys": [
@@ -20784,8 +20805,8 @@
       },
       {
         "name": "S咲-Saki-",
-        "url": "https://nikkoso.jp/slot/?page2238=2",
-        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=2",
+        "url": "https://nikkoso.jp/slot/?page2238=3",
+        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=3",
         "modelNames": [],
         "kind": "pachislot",
         "makerKeys": [
@@ -20984,8 +21005,8 @@
       },
       {
         "name": "ぱちスロ ウルトラセブン",
-        "url": "https://nikkoso.jp/slot/?page2238=3",
-        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=3",
+        "url": "https://nikkoso.jp/slot/?page2238=4",
+        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=4",
         "modelNames": [],
         "kind": "pachislot",
         "makerKeys": [
@@ -21184,8 +21205,8 @@
       },
       {
         "name": "パチスロ 戦姫絶唱シンフォギア",
-        "url": "https://nikkoso.jp/slot/?page2238=4",
-        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=4",
+        "url": "https://nikkoso.jp/slot/?page2238=5",
+        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=5",
         "modelNames": [],
         "kind": "pachislot",
         "makerKeys": [
@@ -21194,6 +21215,6 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-22T10:30:51.809349+00:00"
+    "fetchedAt": "2026-12-23T10:25:48.430174+00:00"
   }
 }
