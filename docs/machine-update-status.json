@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-23T10:25:50.980253+00:00",
+  "checkedAt": "2026-12-24T10:39:08.489606+00:00",
   "bootstrap": false,
-  "noticeRefreshSucceeded": true,
+  "noticeRefreshSucceeded": false,
   "nameRefreshSucceeded": true,
-  "healthy": true,
+  "healthy": false,
   "freshSources": [
     "kitadenshi",
     "yamasa",
@@ -24,9 +24,7 @@
   ],
   "newModels": [],
   "newlyNamed": [],
-  "renamed": [
-    "notice-2ef1ee1e410afd76838a0240"
-  ],
+  "renamed": [],
   "pending": [
     "notice-d9b82a9cd104c1ab549d6267",
     "notice-05045e748f8768a6a3c539e2",
@@ -213,7 +211,7 @@
   "counts": {
     "newModels": 0,
     "newlyNamed": 0,
-    "renamed": 1,
+    "renamed": 0,
     "pending": 94,
     "cachedNames": 85
   }
