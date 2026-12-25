@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-24T10:39:08.489606+00:00",
+  "checkedAt": "2026-12-25T10:47:36.622754+00:00",
   "bootstrap": false,
   "noticeRefreshSucceeded": false,
   "nameRefreshSucceeded": true,
@@ -22,10 +22,23 @@
   "unavailableSources": [
     "sankyo"
   ],
-  "newModels": [],
+  "newModels": [
+    "notice-9034e6d22d541f28a728fc76",
+    "notice-6b3044e342f7912248d8309f",
+    "notice-9384553b866a07a95f663f51",
+    "notice-a436fb787b2b0e22bd60c6f7",
+    "notice-c7ae66360053a31111af501a",
+    "notice-531f3d172e2df2e856475db8"
+  ],
   "newlyNamed": [],
   "renamed": [],
   "pending": [
+    "notice-9034e6d22d541f28a728fc76",
+    "notice-6b3044e342f7912248d8309f",
+    "notice-9384553b866a07a95f663f51",
+    "notice-a436fb787b2b0e22bd60c6f7",
+    "notice-c7ae66360053a31111af501a",
+    "notice-531f3d172e2df2e856475db8",
     "notice-d9b82a9cd104c1ab549d6267",
     "notice-05045e748f8768a6a3c539e2",
     "notice-1b573e47f406d9fc670ddd29",
@@ -209,10 +222,10 @@
     "notice-fb79ebd36cf0ecf99c3df2d8"
   ],
   "counts": {
-    "newModels": 0,
+    "newModels": 6,
     "newlyNamed": 0,
     "renamed": 0,
-    "pending": 94,
+    "pending": 100,
     "cachedNames": 85
   }
 }
