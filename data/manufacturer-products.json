@@ -579,7 +579,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-25T10:45:19.832626+00:00"
+    "fetchedAt": "2026-12-26T10:14:59.003543+00:00"
   },
   "yamasa": {
     "products": [
@@ -1941,7 +1941,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-25T10:45:46.167453+00:00"
+    "fetchedAt": "2026-12-26T10:15:25.328259+00:00"
   },
   "sammy": {
     "products": [
@@ -5027,7 +5027,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-25T10:45:49.127604+00:00"
+    "fetchedAt": "2026-12-26T10:15:28.124505+00:00"
   },
   "bellco": {
     "products": [
@@ -5223,7 +5223,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-25T10:45:51.784768+00:00"
+    "fetchedAt": "2026-12-26T10:15:30.617422+00:00"
   },
   "sankyo": {
     "products": [
@@ -7546,7 +7546,7 @@
     ],
     "status": "stale",
     "fetchedAt": "2026-12-20T09:37:09.356341+00:00",
-    "error": "ValueError: SANKYO product brand is not identified"
+    "error": "ValueError: SANKYO collection index layout changed"
   },
   "newgin": {
     "products": [
@@ -9059,7 +9059,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-25T10:46:12.105326+00:00"
+    "fetchedAt": "2026-12-26T10:15:34.532400+00:00"
   },
   "toyomaru": {
     "products": [
@@ -9455,7 +9455,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-25T10:46:20.630539+00:00"
+    "fetchedAt": "2026-12-26T10:15:43.044376+00:00"
   },
   "sansei": {
     "products": [
@@ -9971,7 +9971,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-25T10:46:29.944324+00:00"
+    "fetchedAt": "2026-12-26T10:15:52.660187+00:00"
   },
   "enterrise": {
     "products": [
@@ -10237,7 +10237,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-25T10:46:38.295677+00:00"
+    "fetchedAt": "2026-12-26T10:16:01.019336+00:00"
   },
   "net": {
     "products": [
@@ -10471,7 +10471,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-25T10:46:42.730604+00:00"
+    "fetchedAt": "2026-12-26T10:16:05.438559+00:00"
   },
   "takao": {
     "products": [
@@ -10797,7 +10797,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-25T10:46:44.480368+00:00"
+    "fetchedAt": "2026-12-26T10:16:07.095516+00:00"
   },
   "maruhon": {
     "products": [
@@ -11023,7 +11023,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-25T10:46:56.211376+00:00"
+    "fetchedAt": "2026-12-26T10:16:18.596146+00:00"
   },
   "nichidenkyo": {
     "products": [
@@ -15979,7 +15979,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-25T10:46:58.563375+00:00"
+    "fetchedAt": "2026-12-26T10:16:20.779896+00:00"
   },
   "nikkoso": {
     "products": [
@@ -21214,7 +21214,8 @@
         ]
       }
     ],
-    "status": "fresh",
-    "fetchedAt": "2026-12-25T10:47:34.615395+00:00"
+    "status": "stale",
+    "fetchedAt": "2026-12-25T10:47:34.615395+00:00",
+    "error": "ValueError: Nikkoso returned no product rows"
   }
 }
