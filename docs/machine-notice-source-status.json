@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-26T10:14:54.762150+00:00",
+  "checkedAt": "2026-12-26T11:22:40.899422+00:00",
   "sources": [
     {
       "url": "https://www.pref.fukui.lg.jp/kenkei/doc/kenkei/yuugikikenteikouji.html",
@@ -13,9 +13,9 @@
     },
     {
       "url": "https://www.pref.yamagata.jp/800028/kensei/police/procedures/kentei-yuugi.html",
-      "status": "failed",
-      "error": "Traceback (most recent call last):\n  File \"/home/runner/work/shimazu-catalog/shimazu-catalog/scripts/build_notice_catalog.py\", line 298, in <module>\n    main()\n  File \"/home/runner/work/shimazu-catalog/shimazu-catalog/scripts/build_notice_catalog.py\", line 280, in main\n    rows = parse_pdf(data, url)\n           ^^^^^^^^^^^^^^^^^^^^\n  File \"/home/runner/work/shimazu-catalog/shimazu-catalog/scripts/build_notice_catalog.py\", line 175, in parse_pdf\n    raise ValueError(f\"No machine rows found on page {page_number}\")\nValueError: No machine rows found on page 2\n"
+      "status": "fresh",
+      "error": null
     }
   ],
-  "healthy": false
+  "healthy": true
 }

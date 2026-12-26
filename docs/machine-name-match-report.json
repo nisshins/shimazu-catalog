@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-26T10:16:23.135835+00:00",
+  "generatedAt": "2026-12-26T11:24:34.444771+00:00",
   "sources": [
     {
       "id": "kitadenshi",
       "status": "fresh",
-      "fetchedAt": "2026-12-26T10:14:59.003543+00:00",
+      "fetchedAt": "2026-12-26T11:22:45.166099+00:00",
       "products": 72,
       "error": null,
       "acquisition": "http"
@@ -12,7 +12,7 @@
     {
       "id": "yamasa",
       "status": "fresh",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "products": 226,
       "error": null,
       "acquisition": "http"
@@ -20,7 +20,7 @@
     {
       "id": "sammy",
       "status": "fresh",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "products": 308,
       "error": null,
       "acquisition": "http"
@@ -28,7 +28,7 @@
     {
       "id": "bellco",
       "status": "fresh",
-      "fetchedAt": "2026-12-26T10:15:30.617422+00:00",
+      "fetchedAt": "2026-12-26T11:23:17.427023+00:00",
       "products": 19,
       "error": null,
       "acquisition": "http"
@@ -38,13 +38,13 @@
       "status": "stale",
       "fetchedAt": "2026-12-20T09:37:09.356341+00:00",
       "products": 193,
-      "error": "ValueError: SANKYO collection index layout changed",
+      "error": "ValueError: SANKYO product brand is not identified",
       "acquisition": "http"
     },
     {
       "id": "newgin",
       "status": "fresh",
-      "fetchedAt": "2026-12-26T10:15:34.532400+00:00",
+      "fetchedAt": "2026-12-26T11:23:43.800061+00:00",
       "products": 137,
       "error": null,
       "acquisition": "http"
@@ -52,7 +52,7 @@
     {
       "id": "toyomaru",
       "status": "fresh",
-      "fetchedAt": "2026-12-26T10:15:43.044376+00:00",
+      "fetchedAt": "2026-12-26T11:23:52.384842+00:00",
       "products": 39,
       "error": null,
       "acquisition": "http"
@@ -60,7 +60,7 @@
     {
       "id": "sansei",
       "status": "fresh",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "products": 51,
       "error": null,
       "acquisition": "http"
@@ -68,7 +68,7 @@
     {
       "id": "enterrise",
       "status": "fresh",
-      "fetchedAt": "2026-12-26T10:16:01.019336+00:00",
+      "fetchedAt": "2026-12-26T11:24:10.151613+00:00",
       "products": 26,
       "error": null,
       "acquisition": "http"
@@ -76,7 +76,7 @@
     {
       "id": "net",
       "status": "fresh",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "products": 19,
       "error": null,
       "acquisition": "http"
@@ -84,7 +84,7 @@
     {
       "id": "takao",
       "status": "fresh",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "products": 32,
       "error": null,
       "acquisition": "http"
@@ -92,7 +92,7 @@
     {
       "id": "maruhon",
       "status": "fresh",
-      "fetchedAt": "2026-12-26T10:16:18.596146+00:00",
+      "fetchedAt": "2026-12-26T11:24:29.336700+00:00",
       "products": 22,
       "error": null,
       "acquisition": "http"
@@ -100,7 +100,7 @@
     {
       "id": "nichidenkyo",
       "status": "fresh",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "products": 450,
       "error": null,
       "acquisition": "http"
@@ -122,7 +122,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/tok_re/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -142,7 +142,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -172,7 +172,7 @@
       "productUrl": "https://www.newgin.co.jp/products/gifuu4",
       "evidenceUrl": "https://www.newgin.co.jp/machine/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:34.532400+00:00",
+      "fetchedAt": "2026-12-26T11:23:43.800061+00:00",
       "stale": false
     },
     {
@@ -182,7 +182,7 @@
       "productUrl": "https://www.sansei-rd.com/products23/e_you_zitsu/index.html",
       "evidenceUrl": "https://www.sansei-rd.com/products/2026.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -192,7 +192,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/e_hok_ke_gekito/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -202,7 +202,7 @@
       "productUrl": "https://www.sansei-rd.com/products23/e_overlord2/index.html",
       "evidenceUrl": "https://www.sansei-rd.com/products/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -232,7 +232,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -242,7 +242,7 @@
       "productUrl": "https://yamasa-next.co.jp/slot/mktrd/",
       "evidenceUrl": "https://yamasa-next.co.jp/slots",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -252,7 +252,7 @@
       "productUrl": "https://yamasa-next.co.jp/slot/zgmhm3/",
       "evidenceUrl": "https://yamasa-next.co.jp/slots",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -262,7 +262,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/e_sha_fr/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -272,7 +272,7 @@
       "productUrl": "https://maruhon-kogyo.co.jp/product/s-2026",
       "evidenceUrl": "https://maruhon-kogyo.co.jp/product/s-2026",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:18.596146+00:00",
+      "fetchedAt": "2026-12-26T11:24:29.336700+00:00",
       "stale": false
     },
     {
@@ -282,7 +282,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_twi_an_p2/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -292,7 +292,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -322,7 +322,7 @@
       "productUrl": "https://yamasa-next.co.jp/slot/prskkm/",
       "evidenceUrl": "https://yamasa-next.co.jp/slots",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -332,7 +332,7 @@
       "productUrl": "https://www.newgin.co.jp/products/keiji_kumonokanatani",
       "evidenceUrl": "https://www.newgin.co.jp/machine/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:34.532400+00:00",
+      "fetchedAt": "2026-12-26T11:23:43.800061+00:00",
       "stale": false
     },
     {
@@ -342,7 +342,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2025/no-game-no-life.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -392,7 +392,7 @@
       "productUrl": "https://www.newgin.co.jp/products/lmahoako",
       "evidenceUrl": "https://www.newgin.co.jp/machine/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:34.532400+00:00",
+      "fetchedAt": "2026-12-26T11:23:43.800061+00:00",
       "stale": false
     },
     {
@@ -422,7 +422,7 @@
       "productUrl": "https://www.net-fun.co.jp/mogdai/",
       "evidenceUrl": "https://www.net-fun.co.jp/product",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -442,7 +442,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_lyc_re/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -452,7 +452,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/e_tok_re/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -462,7 +462,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/e_nan_ta_3/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -482,7 +482,7 @@
       "productUrl": "https://www.newgin.co.jp/products/eaccelworld/",
       "evidenceUrl": "https://www.newgin.co.jp/machine/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:34.532400+00:00",
+      "fetchedAt": "2026-12-26T11:23:43.800061+00:00",
       "stale": false
     },
     {
@@ -502,7 +502,7 @@
       "productUrl": "https://www.net-fun.co.jp/yabachiba/",
       "evidenceUrl": "https://www.net-fun.co.jp/product",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -512,7 +512,7 @@
       "productUrl": "https://yamasa-next.co.jp/slot/ac2ro/",
       "evidenceUrl": "https://yamasa-next.co.jp/slots",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -522,7 +522,7 @@
       "productUrl": "https://www.kitadenshi.co.jp/slot/lotis/",
       "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/lotis/",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:14:59.003543+00:00",
+      "fetchedAt": "2026-12-26T11:22:45.166099+00:00",
       "stale": false
     },
     {
@@ -532,7 +532,7 @@
       "productUrl": "https://yamasa-next.co.jp/slot/tlkfv/",
       "evidenceUrl": "https://yamasa-next.co.jp/slots",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -542,7 +542,7 @@
       "productUrl": "https://yamasa-next.co.jp/slot/jmngd/",
       "evidenceUrl": "https://yamasa-next.co.jp/slots",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -582,7 +582,7 @@
       "productUrl": "https://www.sansei-rd.com/products23/e_tensura2/index.html",
       "evidenceUrl": "https://www.sansei-rd.com/products/2026.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -592,7 +592,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/e_shu_va/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -622,7 +622,7 @@
       "productUrl": "https://www.newgin.co.jp/pub/machine/elycorisrecoil/",
       "evidenceUrl": "https://www.newgin.co.jp/machine/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:34.532400+00:00",
+      "fetchedAt": "2026-12-26T11:23:43.800061+00:00",
       "stale": false
     },
     {
@@ -642,7 +642,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_kab_ne/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -652,7 +652,7 @@
       "productUrl": "https://www.kitadenshi.co.jp/slot/myjuggler6/",
       "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/myjuggler6/",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:14:59.003543+00:00",
+      "fetchedAt": "2026-12-26T11:22:45.166099+00:00",
       "stale": false
     },
     {
@@ -662,7 +662,7 @@
       "productUrl": "https://yamasa-next.co.jp/slot/tknkoif6/",
       "evidenceUrl": "https://yamasa-next.co.jp/slots",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -672,7 +672,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_ko_kid/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -712,7 +712,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -732,7 +732,7 @@
       "productUrl": "https://www.sansei-rd.com/products23/e_you_zitsu/index.html",
       "evidenceUrl": "https://www.sansei-rd.com/products/2026.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -762,7 +762,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_hok_ke_tensei/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -772,7 +772,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/hok_ke11/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -792,7 +792,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/hok_ke11/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -802,7 +802,7 @@
       "productUrl": "https://www.newgin.co.jp/pub/machine/yasei6/",
       "evidenceUrl": "https://www.newgin.co.jp/machine/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:34.532400+00:00",
+      "fetchedAt": "2026-12-26T11:23:43.800061+00:00",
       "stale": false
     },
     {
@@ -842,7 +842,7 @@
       "productUrl": "https://yamasa-next.co.jp/slot/nplnt/",
       "evidenceUrl": "https://yamasa-next.co.jp/slots",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -862,7 +862,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2025/no-game-no-life.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -872,7 +872,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2025/no-game-no-life.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -882,7 +882,7 @@
       "productUrl": "https://www.newgin.co.jp/pub/machine/keiji_ougon_ichigeki/",
       "evidenceUrl": "https://www.newgin.co.jp/machine/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:34.532400+00:00",
+      "fetchedAt": "2026-12-26T11:23:43.800061+00:00",
       "stale": false
     },
     {
@@ -892,7 +892,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_tok_re/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -902,7 +902,7 @@
       "productUrl": "https://www.sansei-rd.com/products23/e_paripikohmei/index.html",
       "evidenceUrl": "https://www.sansei-rd.com/products/2025.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -942,7 +942,7 @@
       "productUrl": "https://www.newgin.co.jp/pub/machine/shinzatouichi/",
       "evidenceUrl": "https://www.newgin.co.jp/machine/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:34.532400+00:00",
+      "fetchedAt": "2026-12-26T11:23:43.800061+00:00",
       "stale": false
     },
     {
@@ -992,7 +992,7 @@
       "productUrl": "https://www.sansei-rd.com/products23/e_paripikohmei/index.html",
       "evidenceUrl": "https://www.sansei-rd.com/products/2025.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -1012,7 +1012,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/tok_re/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1022,7 +1022,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1032,7 +1032,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1042,7 +1042,7 @@
       "productUrl": "https://www.kitadenshi.co.jp/slot/matador3/",
       "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/matador3/",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:14:59.003543+00:00",
+      "fetchedAt": "2026-12-26T11:22:45.166099+00:00",
       "stale": false
     },
     {
@@ -1052,7 +1052,7 @@
       "productUrl": "https://yamasa-next.co.jp/slot/bbtnpbt/",
       "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -1062,7 +1062,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1072,7 +1072,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1082,7 +1082,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2024/dd-hokuto3.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -1092,7 +1092,7 @@
       "productUrl": "https://www.net-fun.co.jp/hanagasa/",
       "evidenceUrl": "https://www.net-fun.co.jp/product",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -1102,7 +1102,7 @@
       "productUrl": "https://www.net-fun.co.jp/haremA",
       "evidenceUrl": "https://www.net-fun.co.jp/product",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -1132,7 +1132,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/zon_sa/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1162,7 +1162,7 @@
       "productUrl": "https://www.sansei-rd.com/products23/e_garo_ss3000lt/index.html",
       "evidenceUrl": "https://www.sansei-rd.com/products/2025.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -1212,7 +1212,7 @@
       "productUrl": "https://yamasa-next.co.jp/slot/spbjck/",
       "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -1232,7 +1232,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1242,7 +1242,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/e_sou_ke/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1292,7 +1292,7 @@
       "productUrl": "https://www.toyomaru.jp/machine/2024y/eaNATSUgo.html",
       "evidenceUrl": "https://www.toyomaru.jp/machine/2024y/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:43.044376+00:00",
+      "fetchedAt": "2026-12-26T11:23:52.384842+00:00",
       "stale": false
     },
     {
@@ -1302,7 +1302,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_dan_ba/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1332,7 +1332,7 @@
       "productUrl": "https://www.net-fun.co.jp/chibariyo2PLUS/",
       "evidenceUrl": "https://www.net-fun.co.jp/product",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -1342,7 +1342,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1352,7 +1352,7 @@
       "productUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1402,7 +1402,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/ini_d2nd/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1422,7 +1422,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1432,7 +1432,7 @@
       "productUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1442,7 +1442,7 @@
       "productUrl": "https://www.newgin.co.jp/pub/machine/kyoncy",
       "evidenceUrl": "https://www.newgin.co.jp/machine/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:34.532400+00:00",
+      "fetchedAt": "2026-12-26T11:23:43.800061+00:00",
       "stale": false
     },
     {
@@ -1452,7 +1452,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/bra_ra4/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1462,7 +1462,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2024/kaiji_numa5.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -1482,7 +1482,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2024/dd-hokuto3.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -1502,7 +1502,7 @@
       "productUrl": "https://yamasa-next.co.jp/slots?paged=2",
       "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -1512,7 +1512,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/hok_ke10/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1532,7 +1532,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1542,7 +1542,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1552,7 +1552,7 @@
       "productUrl": "https://www.kitadenshi.co.jp/slot/ultramiraclejuggler/",
       "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/ultramiraclejuggler/",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:14:59.003543+00:00",
+      "fetchedAt": "2026-12-26T11:22:45.166099+00:00",
       "stale": false
     },
     {
@@ -1562,7 +1562,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/sp_hok_mu/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1592,7 +1592,7 @@
       "productUrl": "https://www.sansei-rd.com/products23/p_garo11st/index.html",
       "evidenceUrl": "https://www.sansei-rd.com/products/2024.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -1602,7 +1602,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1612,7 +1612,7 @@
       "productUrl": "https://www.sansei-rd.com/products23/p_garo11st/index.html",
       "evidenceUrl": "https://www.sansei-rd.com/products/2024.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -1632,7 +1632,7 @@
       "productUrl": "https://www.net-fun.co.jp/showkinA/",
       "evidenceUrl": "https://www.net-fun.co.jp/product",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -1652,7 +1652,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2024/kaiji_numa5.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -1672,7 +1672,7 @@
       "productUrl": "https://www.net-fun.co.jp/chibariyo2/",
       "evidenceUrl": "https://www.net-fun.co.jp/product",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -1682,7 +1682,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1692,7 +1692,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1712,7 +1712,7 @@
       "productUrl": "https://www.toyomaru.jp/machine/2024y/pa100vergo.html",
       "evidenceUrl": "https://www.toyomaru.jp/machine/2024y/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:43.044376+00:00",
+      "fetchedAt": "2026-12-26T11:23:52.384842+00:00",
       "stale": false
     },
     {
@@ -1722,7 +1722,7 @@
       "productUrl": "https://www.kitadenshi.co.jp/slot/kingcreator30/",
       "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/kingcreator30/",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:14:59.003543+00:00",
+      "fetchedAt": "2026-12-26T11:22:45.166099+00:00",
       "stale": false
     },
     {
@@ -1732,7 +1732,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/gol_ka/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1742,7 +1742,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/nan_ta2/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1752,7 +1752,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1762,7 +1762,7 @@
       "productUrl": "https://yamasa-next.co.jp/slots?paged=2",
       "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -1782,7 +1782,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1802,7 +1802,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1812,7 +1812,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/dai_ga/ ",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1822,7 +1822,7 @@
       "productUrl": "https://www.newgin.co.jp/pub/machine/keiji_shin_3/",
       "evidenceUrl": "https://www.newgin.co.jp/machine/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:34.532400+00:00",
+      "fetchedAt": "2026-12-26T11:23:43.800061+00:00",
       "stale": false
     },
     {
@@ -1882,7 +1882,7 @@
       "productUrl": "https://www.kitadenshi.co.jp/slot/mrjuggler/",
       "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/mrjuggler/",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:14:59.003543+00:00",
+      "fetchedAt": "2026-12-26T11:22:45.166099+00:00",
       "stale": false
     },
     {
@@ -1892,7 +1892,7 @@
       "productUrl": "https://yamasa-next.co.jp/slots?paged=2",
       "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -1902,7 +1902,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2024/kaiji_numa5.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -1912,7 +1912,7 @@
       "productUrl": "https://www.sansei-rd.com/products23/gd_garo_gt/index.html",
       "evidenceUrl": "https://www.sansei-rd.com/products/2024.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -1942,7 +1942,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/fir_dr/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -1972,7 +1972,7 @@
       "productUrl": "https://www.toyomaru.jp/machine/2023y/mankai_ranman.html",
       "evidenceUrl": "https://www.toyomaru.jp/machine/2023y/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:43.044376+00:00",
+      "fetchedAt": "2026-12-26T11:23:52.384842+00:00",
       "stale": false
     },
     {
@@ -1982,7 +1982,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -1992,7 +1992,7 @@
       "productUrl": "https://www.net-fun.co.jp/kengan/",
       "evidenceUrl": "https://www.net-fun.co.jp/product",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -2002,7 +2002,7 @@
       "productUrl": "https://yamasa-next.co.jp/slots?paged=2",
       "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=2",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -2022,7 +2022,7 @@
       "productUrl": "https://www.sansei-rd.com/products23/gd_juicy_honey_h/index.html",
       "evidenceUrl": "https://www.sansei-rd.com/products/2023.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -2092,7 +2092,7 @@
       "productUrl": "https://maruhon-kogyo.co.jp/special/tenryu-slb/",
       "evidenceUrl": "https://maruhon-kogyo.co.jp/product/p-2023",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:18.596146+00:00",
+      "fetchedAt": "2026-12-26T11:24:29.336700+00:00",
       "stale": false
     },
     {
@@ -2152,7 +2152,7 @@
       "productUrl": "https://www.net-fun.co.jp/yumeko/",
       "evidenceUrl": "https://www.net-fun.co.jp/product",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -2162,7 +2162,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/bra_ra4/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -2182,7 +2182,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -2192,7 +2192,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -2212,7 +2212,7 @@
       "productUrl": "https://yamasa-next.co.jp/slots?paged=3",
       "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=3",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -2222,7 +2222,7 @@
       "productUrl": "https://www.kitadenshi.co.jp/slot/myflower2-30/",
       "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/myflower2-30/",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:14:59.003543+00:00",
+      "fetchedAt": "2026-12-26T11:22:45.166099+00:00",
       "stale": false
     },
     {
@@ -2232,7 +2232,7 @@
       "productUrl": "https://www.kitadenshi.co.jp/slot/gogojuggler3/",
       "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/gogojuggler3/",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:14:59.003543+00:00",
+      "fetchedAt": "2026-12-26T11:22:45.166099+00:00",
       "stale": false
     },
     {
@@ -2242,7 +2242,7 @@
       "productUrl": "https://www.net-fun.co.jp/kumada/",
       "evidenceUrl": "https://www.net-fun.co.jp/product/page/2",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -2282,7 +2282,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2023/sadako-3d.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -2292,7 +2292,7 @@
       "productUrl": "https://maruhon-kogyo.co.jp/special/tenryu-slb/",
       "evidenceUrl": "https://maruhon-kogyo.co.jp/product/p-2023",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:18.596146+00:00",
+      "fetchedAt": "2026-12-26T11:24:29.336700+00:00",
       "stale": false
     },
     {
@@ -2342,7 +2342,7 @@
       "productUrl": "https://www.sansei-rd.com/products23/p_juicy_honey_h/index.html",
       "evidenceUrl": "https://www.sansei-rd.com/products/2023.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -2442,7 +2442,7 @@
       "productUrl": "https://www.toyomaru.jp/machine/2022y/nangoku_hanahai.html",
       "evidenceUrl": "https://www.toyomaru.jp/machine/2022y/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:43.044376+00:00",
+      "fetchedAt": "2026-12-26T11:23:52.384842+00:00",
       "stale": false
     },
     {
@@ -2452,7 +2452,7 @@
       "productUrl": "https://www.toyomaru.jp/machine/2022y/nangoku_hanahai.html",
       "evidenceUrl": "https://www.toyomaru.jp/machine/2022y/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:43.044376+00:00",
+      "fetchedAt": "2026-12-26T11:23:52.384842+00:00",
       "stale": false
     },
     {
@@ -2462,7 +2462,7 @@
       "productUrl": "https://www.newgin.co.jp/pub/machine/mottoabudeka/",
       "evidenceUrl": "https://www.newgin.co.jp/machine/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:34.532400+00:00",
+      "fetchedAt": "2026-12-26T11:23:43.800061+00:00",
       "stale": false
     },
     {
@@ -2492,7 +2492,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/tat_yu/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -2502,7 +2502,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/nan_ta2/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -2542,7 +2542,7 @@
       "productUrl": "https://yamasa-next.co.jp/slots?paged=3",
       "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=3",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -2552,7 +2552,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -2562,7 +2562,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -2572,7 +2572,7 @@
       "productUrl": "https://www.kitadenshi.co.jp/slot/happyjugglerv3/",
       "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/happyjugglerv3/",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:14:59.003543+00:00",
+      "fetchedAt": "2026-12-26T11:22:45.166099+00:00",
       "stale": false
     },
     {
@@ -2592,7 +2592,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -2602,7 +2602,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2021/kaiji5.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -2612,7 +2612,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -2622,7 +2622,7 @@
       "productUrl": "https://www.net-fun.co.jp/CBR-25_2022/",
       "evidenceUrl": "https://www.net-fun.co.jp/product/page/2",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -2662,7 +2662,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/per_so/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -2672,7 +2672,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/har_bo/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -2702,7 +2702,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -2732,7 +2732,7 @@
       "productUrl": "https://yamasa-next.co.jp/slots?paged=3",
       "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=3",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -2752,7 +2752,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -2782,7 +2782,7 @@
       "productUrl": "https://maruhon-kogyo.co.jp/special/shin-syaka/",
       "evidenceUrl": "https://maruhon-kogyo.co.jp/product/p-2021",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:18.596146+00:00",
+      "fetchedAt": "2026-12-26T11:24:29.336700+00:00",
       "stale": false
     },
     {
@@ -2792,7 +2792,7 @@
       "productUrl": "https://maruhon-kogyo.co.jp/special/shin-syaka/",
       "evidenceUrl": "https://maruhon-kogyo.co.jp/product/p-2021",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:18.596146+00:00",
+      "fetchedAt": "2026-12-26T11:24:29.336700+00:00",
       "stale": false
     },
     {
@@ -2802,7 +2802,7 @@
       "productUrl": "https://www.toyomaru.jp/machine/2022y/animal_mansion.html",
       "evidenceUrl": "https://www.toyomaru.jp/machine/2022y/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:43.044376+00:00",
+      "fetchedAt": "2026-12-26T11:23:52.384842+00:00",
       "stale": false
     },
     {
@@ -2812,7 +2812,7 @@
       "productUrl": "https://www.sansei-rd.com/products18/p_garo_museum/",
       "evidenceUrl": "https://www.sansei-rd.com/products/2022.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -2832,7 +2832,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2021/realoni2.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -2862,7 +2862,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2022/appare-natsumonogatari.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -2872,7 +2872,7 @@
       "productUrl": "https://yamasa-next.co.jp/slots?paged=4",
       "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=4",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -2922,7 +2922,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -2932,7 +2932,7 @@
       "productUrl": "https://www.toyomaru.jp/machine/2022y/mankaimatsuri.html",
       "evidenceUrl": "https://www.toyomaru.jp/machine/2022y/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:43.044376+00:00",
+      "fetchedAt": "2026-12-26T11:23:52.384842+00:00",
       "stale": false
     },
     {
@@ -2942,7 +2942,7 @@
       "productUrl": "https://www.net-fun.co.jp/jujika5/",
       "evidenceUrl": "https://www.net-fun.co.jp/product/page/2",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -2962,7 +2962,7 @@
       "productUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -2982,7 +2982,7 @@
       "productUrl": "https://www.s-bellco.co.jp/products/slot/yama_superjackpot/",
       "evidenceUrl": "https://www.s-bellco.co.jp/products/slot/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:30.617422+00:00",
+      "fetchedAt": "2026-12-26T11:23:17.427023+00:00",
       "stale": false
     },
     {
@@ -2992,7 +2992,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2021/kaiji5.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -3062,7 +3062,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -3072,7 +3072,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2021/dd-hokuto2.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -3082,7 +3082,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -3132,7 +3132,7 @@
       "productUrl": "https://yamasa-next.co.jp/slots?paged=4",
       "evidenceUrl": "https://yamasa-next.co.jp/slots?paged=4",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:25.328259+00:00",
+      "fetchedAt": "2026-12-26T11:23:11.638165+00:00",
       "stale": false
     },
     {
@@ -3152,7 +3152,7 @@
       "productUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -3212,7 +3212,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2021/realoni2.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -3222,7 +3222,7 @@
       "productUrl": "https://www.sansei-rd.com/products18/p_god_eater_ki/",
       "evidenceUrl": "https://www.sansei-rd.com/products/2021.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -3232,7 +3232,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -3242,7 +3242,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -3262,7 +3262,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2021/realoni2.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -3282,7 +3282,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -3292,7 +3292,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -3312,7 +3312,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2021/dd-hokuto2.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -3322,7 +3322,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -3342,7 +3342,7 @@
       "productUrl": "https://www.toyomaru.jp/machine/2021y/mankaihanabi.html",
       "evidenceUrl": "https://www.toyomaru.jp/machine/2021y/",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:43.044376+00:00",
+      "fetchedAt": "2026-12-26T11:23:52.384842+00:00",
       "stale": false
     },
     {
@@ -3352,7 +3352,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/codegeass3/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -3382,7 +3382,7 @@
       "productUrl": "https://www.sansei-rd.com/products18/p_tsubasa2020/",
       "evidenceUrl": "https://www.sansei-rd.com/products/2021.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -3392,7 +3392,7 @@
       "productUrl": "https://www.net-fun.co.jp/ROLICLU/",
       "evidenceUrl": "https://www.net-fun.co.jp/product/page/2",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -3402,7 +3402,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2021/kaiji-tekkotsu.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -3412,7 +3412,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2021/dd-hokuto2.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -3432,7 +3432,7 @@
       "productUrl": "https://www.kitadenshi.co.jp/slot/funkyjuggler2/",
       "evidenceUrl": "https://www.kitadenshi.co.jp/slot-kentei/funkyjuggler2/",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:14:59.003543+00:00",
+      "fetchedAt": "2026-12-26T11:22:45.166099+00:00",
       "stale": false
     },
     {
@@ -3442,7 +3442,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -3452,7 +3452,7 @@
       "productUrl": "https://www.net-fun.co.jp/CBR-30_2021/",
       "evidenceUrl": "https://www.net-fun.co.jp/product/page/2",
       "method": "official-model-pair",
-      "fetchedAt": "2026-12-26T10:16:05.438559+00:00",
+      "fetchedAt": "2026-12-26T11:24:14.646112+00:00",
       "stale": false
     },
     {
@@ -3462,7 +3462,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2020/senrankagura2.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -3482,7 +3482,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2021/kaiji5.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -3492,7 +3492,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2021/kaiji5.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -3502,7 +3502,7 @@
       "productUrl": "https://www.sansei-rd.com/products18/p_kyojin_no_hoshi3/",
       "evidenceUrl": "https://www.sansei-rd.com/products/2021.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -3522,7 +3522,7 @@
       "productUrl": "https://www.sansei-rd.com/products18/pa_warau_salesman_la/",
       "evidenceUrl": "https://www.sansei-rd.com/products/2022.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -3532,7 +3532,7 @@
       "productUrl": "https://www.sansei-rd.com/products18/pa_juicy_honey3/",
       "evidenceUrl": "https://www.sansei-rd.com/products/2021.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -3582,7 +3582,7 @@
       "productUrl": "https://www.sansei-rd.com/products18/p_tsubasa2020/",
       "evidenceUrl": "https://www.sansei-rd.com/products/2021.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -3592,7 +3592,7 @@
       "productUrl": "https://www.sansei-rd.com/products18/pa_juicy_honey3/",
       "evidenceUrl": "https://www.sansei-rd.com/products/2021.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:52.660187+00:00",
+      "fetchedAt": "2026-12-26T11:24:01.765416+00:00",
       "stale": false
     },
     {
@@ -3602,7 +3602,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachislot/ang_be/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/slot.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -3622,7 +3622,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -3632,7 +3632,7 @@
       "productUrl": "https://new.sammy.co.jp/japanese/product/pachinko/sou_ke_te/",
       "evidenceUrl": "https://new.sammy.co.jp/assets/js/pachinko.json",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:15:28.124505+00:00",
+      "fetchedAt": "2026-12-26T11:23:14.672407+00:00",
       "stale": false
     },
     {
@@ -3702,7 +3702,7 @@
       "productUrl": "https://www.takao.gr.jp/product/2021/dd-hokuto2.html",
       "evidenceUrl": "https://www.takao.gr.jp/product/index.html",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:07.095516+00:00",
+      "fetchedAt": "2026-12-26T11:24:16.524354+00:00",
       "stale": false
     },
     {
@@ -3712,7 +3712,7 @@
       "productUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "evidenceUrl": "https://www.nichidenkyo.or.jp/newcomer/list",
       "method": "unique-title-compatible",
-      "fetchedAt": "2026-12-26T10:16:20.779896+00:00",
+      "fetchedAt": "2026-12-26T11:24:31.885389+00:00",
       "stale": false
     },
     {
@@ -3770,6 +3770,12 @@
       "candidates": []
     },
     {
+      "id": "notice-733c6a4b3e393f59be5e19ac",
+      "modelName": "ｅギルますＭＥ",
+      "reason": "no-confirmed-product",
+      "candidates": []
+    },
+    {
       "id": "notice-05045e748f8768a6a3c539e2",
       "modelName": "ｅエデンズゼロＢＡＮ",
       "reason": "no-confirmed-product",
@@ -3788,8 +3794,8 @@
       "candidates": []
     },
     {
-      "id": "notice-733c6a4b3e393f59be5e19ac",
-      "modelName": "ｅギルますＭＥ",
+      "id": "notice-62411d71db1506ce909181a0",
+      "modelName": "ＬＢパチスロ閃乱カグラＢＴ／Ａ６",
       "reason": "no-confirmed-product",
       "candidates": []
     },
@@ -3868,12 +3874,6 @@
     {
       "id": "notice-44e5c1ee7c95a9da9e5d27b0",
       "modelName": "Ｌドリスタ サイコロＤＥパラダイスＺＦ",
-      "reason": "no-confirmed-product",
-      "candidates": []
-    },
-    {
-      "id": "notice-62411d71db1506ce909181a0",
-      "modelName": "ＬＢパチスロ閃乱カグラＢＴ／Ａ６",
       "reason": "no-confirmed-product",
       "candidates": []
     },
@@ -10364,35 +10364,40 @@
       "matched": 0,
       "pending": 9
     },
-    "株式会社高尾": {
-      "total": 27,
-      "matched": 14,
-      "pending": 13
+    "株式会社 高尾": {
+      "total": 20,
+      "matched": 9,
+      "pending": 11
     },
-    "株式会社七匠": {
-      "total": 4,
+    "株式会社 サンセイアールアンドディ": {
+      "total": 32,
+      "matched": 12,
+      "pending": 20
+    },
+    "株式会社 七匠": {
+      "total": 5,
       "matched": 1,
-      "pending": 3
+      "pending": 4
     },
-    "株式会社スパイキー": {
+    "株式会社 スパイキー": {
       "total": 3,
       "matched": 0,
       "pending": 3
     },
-    "株式会社ビスティ": {
-      "total": 14,
-      "matched": 8,
-      "pending": 6
+    "株式会社 ビスティ": {
+      "total": 31,
+      "matched": 16,
+      "pending": 15
     },
-    "株式会社サンセイアールアンドディ": {
-      "total": 27,
-      "matched": 9,
-      "pending": 18
+    "株式会社オーイズミ・アミュージオ": {
+      "total": 3,
+      "matched": 1,
+      "pending": 2
     },
     "サミー株式会社": {
-      "total": 42,
+      "total": 44,
       "matched": 12,
-      "pending": 30
+      "pending": 32
     },
     "株式会社ディ・ライト": {
       "total": 49,
@@ -10419,11 +10424,6 @@
       "matched": 2,
       "pending": 9
     },
-    "株式会社 ビスティ": {
-      "total": 30,
-      "matched": 16,
-      "pending": 14
-    },
     "株式会社 三共": {
       "total": 49,
       "matched": 39,
@@ -10437,11 +10437,6 @@
     "株式会社オーゼキ": {
       "total": 4,
       "matched": 2,
-      "pending": 2
-    },
-    "株式会社オーイズミ・アミュージオ": {
-      "total": 3,
-      "matched": 1,
       "pending": 2
     },
     "株式会社 アムテックス": {
@@ -10509,11 +10504,6 @@
       "matched": 0,
       "pending": 1
     },
-    "株式会社 七匠": {
-      "total": 4,
-      "matched": 1,
-      "pending": 3
-    },
     "株式会社 JFJ": {
       "total": 23,
       "matched": 4,
@@ -10533,11 +10523,6 @@
       "total": 26,
       "matched": 2,
       "pending": 24
-    },
-    "株式会社 サンセイアールアンドディ": {
-      "total": 31,
-      "matched": 12,
-      "pending": 19
     },
     "マルホン工業株式会社": {
       "total": 23,
@@ -10584,6 +10569,11 @@
       "matched": 0,
       "pending": 3
     },
+    "株式会社七匠": {
+      "total": 3,
+      "matched": 1,
+      "pending": 2
+    },
     "株式会社 パオン・ディーピー": {
       "total": 6,
       "matched": 1,
@@ -10603,6 +10593,11 @@
       "total": 5,
       "matched": 1,
       "pending": 4
+    },
+    "株式会社高尾": {
+      "total": 26,
+      "matched": 14,
+      "pending": 12
     },
     "株式会社オーイズミラボ": {
       "total": 1,
@@ -10628,11 +10623,6 @@
       "total": 14,
       "matched": 9,
       "pending": 5
-    },
-    "株式会社 高尾": {
-      "total": 19,
-      "matched": 9,
-      "pending": 10
     },
     "株式会社 ミズホ": {
       "total": 17,
@@ -10769,11 +10759,6 @@
       "matched": 1,
       "pending": 1
     },
-    "株式会社 スパイキー": {
-      "total": 2,
-      "matched": 0,
-      "pending": 2
-    },
     "株式会社 A-gon": {
       "total": 1,
       "matched": 0,
@@ -10790,9 +10775,9 @@
       "pending": 17
     },
     "サミー 株式会社": {
-      "total": 3,
+      "total": 1,
       "matched": 1,
-      "pending": 2
+      "pending": 0
     },
     "株式会社 ゼクロスクリエイティブ": {
       "total": 2,
@@ -10944,6 +10929,11 @@
       "matched": 2,
       "pending": 4
     },
+    "株式会社ビスティ": {
+      "total": 13,
+      "matched": 8,
+      "pending": 5
+    },
     "株式会社ソフィア": {
       "total": 12,
       "matched": 0,
@@ -10958,6 +10948,16 @@
       "total": 5,
       "matched": 0,
       "pending": 5
+    },
+    "株式会社スパイキー": {
+      "total": 2,
+      "matched": 0,
+      "pending": 2
+    },
+    "株式会社サンセイアールアンドディ": {
+      "total": 26,
+      "matched": 9,
+      "pending": 17
     },
     "株式会社EXCITE": {
       "total": 1,
