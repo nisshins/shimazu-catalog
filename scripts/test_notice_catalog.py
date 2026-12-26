@@ -70,6 +70,77 @@ class CatalogTests(unittest.TestCase):
         self.assertNotIn('代表者氏名', str(result))
         self.assertNotIn('住所付き申請者', str(result))
 
+    def yamagata_pdf(self, pages, dates=None):
+        header = ['申請者の氏名又は名称及び住所', '代表者の氏名(法人の場合)', '型式の概要', None, None, '検定番号', '有効期間']
+        kind_header = [None, None, '遊技機の種類', '型式名', '製造業者名', None, None]
+        pdf = Pdf([])
+        pdf.pages = []
+        for i, rows in enumerate(pages):
+            page = Page(rows)
+            date = dates[i] if dates else '令和８年12月24日'
+            page.extract_text = lambda date=date: f'公 示 {date} 山形県公安委員会'
+            page.extract_tables = lambda rows=rows: [[header[:], kind_header[:]] + deepcopy(rows)]
+            pdf.pages.append(page)
+        return pdf
+
+    def parse_yamagata(self, pdf):
+        with patch.object(catalog.pdfplumber, 'open', return_value=pdf):
+            return catalog.parse_pdf(b'pdf', 'https://www.pref.yamagata.jp/documents/5667/test.pdf')
+
+    def yamagata_rows(self):
+        return [['申請者', '代表者', '回胴式遊技機', f'Lテスト{i}', '株式会社試験', f'6S{i:04d}', '３年間']
+                for i in range(1, 7)]
+
+    def test_yamagata_blank_final_template_retains_all_six_records(self):
+        pdf = self.yamagata_pdf([self.yamagata_rows(), [[None]*7, ['  ']*7]])
+        result = self.parse_yamagata(pdf)
+        self.assertEqual(len(result), 6)
+        self.assertEqual([r['sourcePage'] for r in result], [1]*6)
+
+    def test_yamagata_missing_first_page_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'No machine rows found on page 1'):
+            self.parse_yamagata(self.yamagata_pdf([[[None]*7], self.yamagata_rows()]))
+
+    def test_yamagata_blank_middle_page_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'No machine rows found on page 2'):
+            self.parse_yamagata(self.yamagata_pdf([self.yamagata_rows(), [[None]*7], self.yamagata_rows()]))
+
+    def test_yamagata_nonempty_malformed_final_row_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'Unrecognized Yamagata row'):
+            self.parse_yamagata(self.yamagata_pdf([self.yamagata_rows(), [[None, None, None, 'L不完全', None, None, None]]]))
+
+    def test_yamagata_changed_date_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'No machine rows found on page 2'):
+            self.parse_yamagata(self.yamagata_pdf([self.yamagata_rows(), [[None]*7]],
+                                                 ['令和８年12月24日', '令和８年12月25日']))
+
+    def test_yamagata_changed_header_is_rejected(self):
+        pdf = self.yamagata_pdf([self.yamagata_rows(), [[None]*7]])
+        rows = pdf.pages[1].extract_tables()[0]
+        rows[1][3] = '別の列'
+        pdf.pages[1].extract_tables = lambda: [rows]
+        with self.assertRaisesRegex(ValueError, 'No machine rows found on page 2'):
+            self.parse_yamagata(pdf)
+
+    def test_yamagata_malformed_empty_template_width_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'No machine rows found on page 2'):
+            self.parse_yamagata(self.yamagata_pdf([self.yamagata_rows(), [[None]*6]]))
+
+    def test_yamagata_header_only_page_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'No machine rows found on page 2'):
+            self.parse_yamagata(self.yamagata_pdf([self.yamagata_rows(), []]))
+
+    def test_yamagata_empty_document_is_rejected(self):
+        with self.assertRaisesRegex(ValueError, 'No machine rows found on page 1'):
+            self.parse_yamagata(self.yamagata_pdf([[[None]*7]]))
+
+    def test_non_yamagata_empty_final_page_is_rejected(self):
+        pdf = Pdf([self.row])
+        pdf.pages.append(Page([]))
+        with patch.object(catalog.pdfplumber, 'open', return_value=pdf):
+            with self.assertRaisesRegex(ValueError, 'No machine rows found on page 2'):
+                catalog.parse_pdf(b'pdf', self.url)
+
     def test_broken_layout_is_rejected(self):
         with self.assertRaises(ValueError):
             self.parse([self.row[:-1]])
