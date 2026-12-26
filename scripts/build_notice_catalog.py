@@ -28,7 +28,7 @@ SOURCES = [
     ("https://www.pref.shizuoka.jp/police/shinse/seikatsu/fueiho/yugiki.html", "/police/_res/projects/project_police/_page_/002/001/249/"),
     ("https://www.pref.yamagata.jp/800028/kensei/police/procedures/kentei-yuugi.html", "/documents/5667/"),
 ]
-PARSER_VERSION = 2
+PARSER_VERSION = 3
 
 
 def compact(value: str) -> str:
@@ -120,6 +120,8 @@ def parse_pdf(data: bytes, source_url: str) -> list[dict]:
     records, sequence = [], []
     yamagata = "yamagata.jp" in source_url
     shizuoka = "shizuoka.jp" in source_url
+    last_yamagata_headers = None
+    last_yamagata_dates = None
     with pdfplumber.open(io.BytesIO(data)) as pdf:
         for page_number, page in enumerate(pdf.pages, 1):
             page_text = compact(page.extract_text() or "")
@@ -132,11 +134,21 @@ def parse_pdf(data: bytes, source_url: str) -> list[dict]:
             if len(tables) != 1:
                 raise ValueError(f"Unexpected notice table layout on page {page_number}")
             count = 0
+            yamagata_headers = []
+            yamagata_blank_rows = 0
+            yamagata_blank_layout = True
             for row in tables[0]:
                 if yamagata:
-                    if not any(row) or compact(row[2] or "") in {"型式の概要", "遊技機の種類"}:
+                    # Blank template cells may be None, empty, or whitespace.
+                    normalized = tuple(compact(value or "") for value in row)
+                    if not any(normalized):
+                        yamagata_blank_rows += 1
+                        yamagata_blank_layout = yamagata_blank_layout and len(row) == 7
                         continue
-                    if len(row) != 7 or compact(row[2] or "") not in KINDS:
+                    if len(normalized) >= 3 and normalized[2] in {"型式の概要", "遊技機の種類"}:
+                        yamagata_headers.append(normalized)
+                        continue
+                    if len(row) != 7 or normalized[2] not in KINDS:
                         raise ValueError(f"Unrecognized Yamagata row on page {page_number}: {row}")
                     # Applicant addresses and representative names are deliberately excluded.
                     _, _, raw_kind, model, maker, approval, _ = [value or "" for value in row]
@@ -172,7 +184,19 @@ def parse_pdf(data: bytes, source_url: str) -> list[dict]:
                 sequence.append(int(compact(number)))
                 count += 1
             if not count:
+                # Yamagata sometimes appends a printed, unused table. Allow only
+                # a final page with identical notice date and table headings,
+                # genuine empty body rows, and at least one earlier data page.
+                if (yamagata and page_number == len(pdf.pages) and page_number > 1
+                        and records and yamagata_blank_rows > 0 and yamagata_blank_layout
+                        and yamagata_headers
+                        and yamagata_headers == last_yamagata_headers
+                        and dates == last_yamagata_dates):
+                    continue
                 raise ValueError(f"No machine rows found on page {page_number}")
+            if yamagata:
+                last_yamagata_headers = yamagata_headers
+                last_yamagata_dates = dates
     if not sequence or sequence != list(range(1, len(sequence) + 1)):
         raise ValueError("Missing or duplicate rows; refusing a partial catalog")
     return records
