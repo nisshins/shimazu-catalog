@@ -579,7 +579,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-27T10:31:34.340693+00:00"
+    "fetchedAt": "2026-12-28T12:01:40.328723+00:00"
   },
   "yamasa": {
     "products": [
@@ -1941,7 +1941,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-27T10:32:00.680227+00:00"
+    "fetchedAt": "2026-12-28T12:02:06.741110+00:00"
   },
   "sammy": {
     "products": [
@@ -5027,7 +5027,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-27T10:32:03.612944+00:00"
+    "fetchedAt": "2026-12-28T12:02:10.261277+00:00"
   },
   "bellco": {
     "products": [
@@ -5223,7 +5223,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-27T10:32:06.940066+00:00"
+    "fetchedAt": "2026-12-28T12:02:13.455148+00:00"
   },
   "sankyo": {
     "products": [
@@ -7559,7 +7559,7 @@
         "makerKeys": [
           "ニューギン"
         ],
-        "announcedAt": "2027-01-08"
+        "announcedAt": "2027-01-25"
       },
       {
         "name": "e花の慶次〜雲のかなたに",
@@ -9059,7 +9059,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-27T10:32:27.355109+00:00"
+    "fetchedAt": "2026-12-28T12:02:36.099044+00:00"
   },
   "toyomaru": {
     "products": [
@@ -9455,7 +9455,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-27T10:32:35.906606+00:00"
+    "fetchedAt": "2026-12-28T12:02:44.916788+00:00"
   },
   "sansei": {
     "products": [
@@ -9971,12 +9971,22 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-27T10:32:44.819931+00:00"
+    "fetchedAt": "2026-12-28T12:02:56.518076+00:00"
   },
   "enterrise": {
     "products": [
       {
-        "name": "NEW! スマスロ ドラゴンズドグマ 2",
+        "name": "NEW! スマスロ 鬼武者 一閃",
+        "url": "https://www.enterrise.co.jp/slot/issen/",
+        "evidenceUrl": "https://www.enterrise.co.jp/slot.php?page=1",
+        "kind": "pachislot",
+        "modelNames": [],
+        "makerKeys": [
+          "エンターライズ・アデリオン公式製品情報"
+        ]
+      },
+      {
+        "name": "スマスロ ドラゴンズドグマ 2",
         "url": "https://www.enterrise.co.jp/slot/dd2/",
         "evidenceUrl": "https://www.enterrise.co.jp/slot.php?page=1",
         "kind": "pachislot",
@@ -10028,7 +10038,7 @@
       {
         "name": "スマスロ デビル メイ クライ 5 ST",
         "url": "https://www.enterrise.co.jp/slot/dmc5st/",
-        "evidenceUrl": "https://www.enterrise.co.jp/slot.php?page=1",
+        "evidenceUrl": "https://www.enterrise.co.jp/slot.php?page=2",
         "kind": "pachislot",
         "modelNames": [],
         "makerKeys": [
@@ -10088,7 +10098,7 @@
       {
         "name": "スマスロ バイオハザード ヴィレッジ",
         "url": "https://www.enterrise.co.jp/slot/village/",
-        "evidenceUrl": "https://www.enterrise.co.jp/slot.php?page=2",
+        "evidenceUrl": "https://www.enterrise.co.jp/slot.php?page=3",
         "kind": "pachislot",
         "modelNames": [],
         "makerKeys": [
@@ -10148,7 +10158,7 @@
       {
         "name": "デビル メイ クライ５",
         "url": "https://www.enterrise.co.jp/slot/dmc5/",
-        "evidenceUrl": "https://www.enterrise.co.jp/slot.php?page=3",
+        "evidenceUrl": "https://www.enterrise.co.jp/slot.php?page=4",
         "kind": "pachislot",
         "modelNames": [],
         "makerKeys": [
@@ -10208,7 +10218,7 @@
       {
         "name": "戦国BASARA HEROES PARTY",
         "url": "https://www.enterrise.co.jp/slot/sbh/",
-        "evidenceUrl": "https://www.enterrise.co.jp/slot.php?page=4",
+        "evidenceUrl": "https://www.enterrise.co.jp/slot.php?page=5",
         "kind": "pachislot",
         "modelNames": [],
         "makerKeys": [
@@ -10237,7 +10247,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-27T10:32:53.192311+00:00"
+    "fetchedAt": "2026-12-28T12:03:05.998666+00:00"
   },
   "net": {
     "products": [
@@ -10471,7 +10481,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-27T10:32:57.638954+00:00"
+    "fetchedAt": "2026-12-28T12:03:10.442877+00:00"
   },
   "takao": {
     "products": [
@@ -10797,7 +10807,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-27T10:32:59.299156+00:00"
+    "fetchedAt": "2026-12-28T12:03:12.548741+00:00"
   },
   "maruhon": {
     "products": [
@@ -11023,7 +11033,7 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-27T10:33:11.019401+00:00"
+    "fetchedAt": "2026-12-28T12:03:25.128214+00:00"
   },
   "nichidenkyo": {
     "products": [
@@ -15979,10 +15989,40 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-27T10:33:13.299600+00:00"
+    "fetchedAt": "2026-12-28T12:03:27.436764+00:00"
   },
   "nikkoso": {
     "products": [
+      {
+        "name": "eフィーバー戦姫絶唱シンフォギア5 超デカ×スマートスタート",
+        "url": "https://nikkoso.jp/pachinko/",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/",
+        "modelNames": [],
+        "kind": "pachinko",
+        "makerKeys": [
+          "SANKYO"
+        ]
+      },
+      {
+        "name": "e天才バカボン～SUPER神SPEC～",
+        "url": "https://nikkoso.jp/pachinko/",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/",
+        "modelNames": [],
+        "kind": "pachinko",
+        "makerKeys": [
+          "ディ・ライト"
+        ]
+      },
+      {
+        "name": "ｅ中森明菜・歌姫伝説～FOR FANS～",
+        "url": "https://nikkoso.jp/pachinko/",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/",
+        "modelNames": [],
+        "kind": "pachinko",
+        "makerKeys": [
+          "ディ・ライト"
+        ]
+      },
       {
         "name": "e 北斗の拳 激闘",
         "url": "https://nikkoso.jp/pachinko/",
@@ -16145,8 +16185,8 @@
       },
       {
         "name": "e結城友奈は勇者である～極限7500～",
-        "url": "https://nikkoso.jp/pachinko/",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/",
+        "url": "https://nikkoso.jp/pachinko/?page2240=2",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=2",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -16155,8 +16195,8 @@
       },
       {
         "name": "e魔法少女リリカルなのはHTEZ2",
-        "url": "https://nikkoso.jp/pachinko/",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/",
+        "url": "https://nikkoso.jp/pachinko/?page2240=2",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=2",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -16165,8 +16205,8 @@
       },
       {
         "name": "e化物語 鬼99ver.",
-        "url": "https://nikkoso.jp/pachinko/",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/",
+        "url": "https://nikkoso.jp/pachinko/?page2240=2",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=2",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -16345,8 +16385,8 @@
       },
       {
         "name": "PA海物語極ジャパンHBD",
-        "url": "https://nikkoso.jp/pachinko/?page2240=2",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=2",
+        "url": "https://nikkoso.jp/pachinko/?page2240=3",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=3",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -16355,8 +16395,8 @@
       },
       {
         "name": "Pゴッドイーター199ゴッドトリガーVER.",
-        "url": "https://nikkoso.jp/pachinko/?page2240=2",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=2",
+        "url": "https://nikkoso.jp/pachinko/?page2240=3",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=3",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -16365,8 +16405,8 @@
       },
       {
         "name": "e源外伝EHLG",
-        "url": "https://nikkoso.jp/pachinko/?page2240=2",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=2",
+        "url": "https://nikkoso.jp/pachinko/?page2240=3",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=3",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -16535,8 +16575,8 @@
       },
       {
         "name": "e牙狼神速神撃3000LT",
-        "url": "https://nikkoso.jp/pachinko/?page2240=3",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=3",
+        "url": "https://nikkoso.jp/pachinko/?page2240=4",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=4",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -16545,8 +16585,8 @@
       },
       {
         "name": "e真・北斗無双 第5章 ドデカSTART",
-        "url": "https://nikkoso.jp/pachinko/?page2240=3",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=3",
+        "url": "https://nikkoso.jp/pachinko/?page2240=4",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=4",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -16705,8 +16745,8 @@
       },
       {
         "name": "P戦国乙女7 終焉の関ヶ原",
-        "url": "https://nikkoso.jp/pachinko/?page2240=4",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=4",
+        "url": "https://nikkoso.jp/pachinko/?page2240=5",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=5",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -16715,8 +16755,8 @@
       },
       {
         "name": "P ToLOVEるダークネス 199ver.",
-        "url": "https://nikkoso.jp/pachinko/?page2240=4",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=4",
+        "url": "https://nikkoso.jp/pachinko/?page2240=5",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=5",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -16885,8 +16925,8 @@
       },
       {
         "name": "P咲-Saki-全国編テンパイ即リーver.",
-        "url": "https://nikkoso.jp/pachinko/?page2240=5",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=5",
+        "url": "https://nikkoso.jp/pachinko/?page2240=6",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=6",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -16895,8 +16935,8 @@
       },
       {
         "name": "Pわんニャンアドベンチャー119ver.",
-        "url": "https://nikkoso.jp/pachinko/?page2240=5",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=5",
+        "url": "https://nikkoso.jp/pachinko/?page2240=6",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=6",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -16905,8 +16945,8 @@
       },
       {
         "name": "P牙狼11～冴島大河～XX",
-        "url": "https://nikkoso.jp/pachinko/?page2240=5",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=5",
+        "url": "https://nikkoso.jp/pachinko/?page2240=6",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=6",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17085,8 +17125,8 @@
       },
       {
         "name": "P頭文字D Non‐Stop 3000Edition",
-        "url": "https://nikkoso.jp/pachinko/?page2240=6",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=6",
+        "url": "https://nikkoso.jp/pachinko/?page2240=7",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=7",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17095,8 +17135,8 @@
       },
       {
         "name": "PストリートファイターV K.O.RUSH",
-        "url": "https://nikkoso.jp/pachinko/?page2240=6",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=6",
+        "url": "https://nikkoso.jp/pachinko/?page2240=7",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=7",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17105,8 +17145,8 @@
       },
       {
         "name": "Pリング 呪いの7日間3",
-        "url": "https://nikkoso.jp/pachinko/?page2240=6",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=6",
+        "url": "https://nikkoso.jp/pachinko/?page2240=7",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=7",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17285,8 +17325,8 @@
       },
       {
         "name": "PA元祖ギンギラパラダイスHBC",
-        "url": "https://nikkoso.jp/pachinko/?page2240=7",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=7",
+        "url": "https://nikkoso.jp/pachinko/?page2240=8",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=8",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17295,8 +17335,8 @@
       },
       {
         "name": "e聖闘士星矢超流星EHTA",
-        "url": "https://nikkoso.jp/pachinko/?page2240=7",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=7",
+        "url": "https://nikkoso.jp/pachinko/?page2240=8",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=8",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17305,8 +17345,8 @@
       },
       {
         "name": "Pゴブリンスレイヤー",
-        "url": "https://nikkoso.jp/pachinko/?page2240=7",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=7",
+        "url": "https://nikkoso.jp/pachinko/?page2240=8",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=8",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17485,8 +17525,8 @@
       },
       {
         "name": "Pルパン三世 THE FIRST",
-        "url": "https://nikkoso.jp/pachinko/?page2240=8",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=8",
+        "url": "https://nikkoso.jp/pachinko/?page2240=9",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=9",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17495,8 +17535,8 @@
       },
       {
         "name": "Pゴッドイーター神がかりVer.",
-        "url": "https://nikkoso.jp/pachinko/?page2240=8",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=8",
+        "url": "https://nikkoso.jp/pachinko/?page2240=9",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=9",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17505,8 +17545,8 @@
       },
       {
         "name": "Pビッグドリーム3",
-        "url": "https://nikkoso.jp/pachinko/?page2240=8",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=8",
+        "url": "https://nikkoso.jp/pachinko/?page2240=9",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=9",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17675,8 +17715,8 @@
       },
       {
         "name": "P真・牙狼2",
-        "url": "https://nikkoso.jp/pachinko/?page2240=9",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=9",
+        "url": "https://nikkoso.jp/pachinko/?page2240=10",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=10",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17685,8 +17725,8 @@
       },
       {
         "name": "Pターミネーター2 TYPE7500",
-        "url": "https://nikkoso.jp/pachinko/?page2240=9",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=9",
+        "url": "https://nikkoso.jp/pachinko/?page2240=10",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=10",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17695,8 +17735,8 @@
       },
       {
         "name": "Pフィーバー戦姫絶唱シンフォギア3黄金絶唱",
-        "url": "https://nikkoso.jp/pachinko/?page2240=9",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=9",
+        "url": "https://nikkoso.jp/pachinko/?page2240=10",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=10",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17875,8 +17915,8 @@
       },
       {
         "name": "P元祖ギンギラパラダイス",
-        "url": "https://nikkoso.jp/pachinko/?page2240=10",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=10",
+        "url": "https://nikkoso.jp/pachinko/?page2240=11",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=11",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17885,8 +17925,8 @@
       },
       {
         "name": "PA巨人の星 明子2000Ver",
-        "url": "https://nikkoso.jp/pachinko/?page2240=10",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=10",
+        "url": "https://nikkoso.jp/pachinko/?page2240=11",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=11",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -17895,8 +17935,8 @@
       },
       {
         "name": "PA激デジ 笑ゥせぇるすまん 最後の忠告",
-        "url": "https://nikkoso.jp/pachinko/?page2240=10",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=10",
+        "url": "https://nikkoso.jp/pachinko/?page2240=11",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=11",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18045,8 +18085,8 @@
       },
       {
         "name": "Pモンスターハンター ダブルクロス",
-        "url": "https://nikkoso.jp/pachinko/?page2240=11",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=11",
+        "url": "https://nikkoso.jp/pachinko/?page2240=12",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=12",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18055,8 +18095,8 @@
       },
       {
         "name": "P地獄少女 華",
-        "url": "https://nikkoso.jp/pachinko/?page2240=11",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=11",
+        "url": "https://nikkoso.jp/pachinko/?page2240=12",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=12",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18225,8 +18265,8 @@
       },
       {
         "name": "P牙狼月虹ノ旅人",
-        "url": "https://nikkoso.jp/pachinko/?page2240=12",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=12",
+        "url": "https://nikkoso.jp/pachinko/?page2240=13",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=13",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18235,8 +18275,8 @@
       },
       {
         "name": "PA激デジ ジューシーハニー3",
-        "url": "https://nikkoso.jp/pachinko/?page2240=12",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=12",
+        "url": "https://nikkoso.jp/pachinko/?page2240=13",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=13",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18245,8 +18285,8 @@
       },
       {
         "name": "Pフィーバーパワフル",
-        "url": "https://nikkoso.jp/pachinko/?page2240=12",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=12",
+        "url": "https://nikkoso.jp/pachinko/?page2240=13",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=13",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18395,8 +18435,8 @@
       },
       {
         "name": "Pキャプテン翼 石崎バージョン",
-        "url": "https://nikkoso.jp/pachinko/?page2240=13",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=13",
+        "url": "https://nikkoso.jp/pachinko/?page2240=14",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=14",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18405,8 +18445,8 @@
       },
       {
         "name": "ぱちんこ ウルトラセブン 超乱舞",
-        "url": "https://nikkoso.jp/pachinko/?page2240=13",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=13",
+        "url": "https://nikkoso.jp/pachinko/?page2240=14",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=14",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18415,8 +18455,8 @@
       },
       {
         "name": "ぱちんこ 冬のソナタ FOREVER",
-        "url": "https://nikkoso.jp/pachinko/?page2240=13",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=13",
+        "url": "https://nikkoso.jp/pachinko/?page2240=14",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=14",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18585,8 +18625,8 @@
       },
       {
         "name": "Pスーパー海物語INジャパン2金富士ver.",
-        "url": "https://nikkoso.jp/pachinko/?page2240=14",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=14",
+        "url": "https://nikkoso.jp/pachinko/?page2240=15",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=15",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18595,8 +18635,8 @@
       },
       {
         "name": "Pフィーバー戦姫絶唱シンフォギア2",
-        "url": "https://nikkoso.jp/pachinko/?page2240=14",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=14",
+        "url": "https://nikkoso.jp/pachinko/?page2240=15",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=15",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18765,8 +18805,8 @@
       },
       {
         "name": "Pちょいパチ海物語3R2A",
-        "url": "https://nikkoso.jp/pachinko/?page2240=15",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=15",
+        "url": "https://nikkoso.jp/pachinko/?page2240=16",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=16",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18925,8 +18965,8 @@
       },
       {
         "name": "P牙狼冴島鋼牙XX",
-        "url": "https://nikkoso.jp/pachinko/?page2240=16",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=16",
+        "url": "https://nikkoso.jp/pachinko/?page2240=17",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=17",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18935,8 +18975,8 @@
       },
       {
         "name": "Pドラム海物語IN沖縄桜SBE",
-        "url": "https://nikkoso.jp/pachinko/?page2240=16",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=16",
+        "url": "https://nikkoso.jp/pachinko/?page2240=17",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=17",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -18945,8 +18985,8 @@
       },
       {
         "name": "P彼岸島RPY",
-        "url": "https://nikkoso.jp/pachinko/?page2240=16",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=16",
+        "url": "https://nikkoso.jp/pachinko/?page2240=17",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=17",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -19105,8 +19145,8 @@
       },
       {
         "name": "CRコマコマ倶楽部＠エイジセレクト",
-        "url": "https://nikkoso.jp/pachinko/?page2240=17",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=17",
+        "url": "https://nikkoso.jp/pachinko/?page2240=18",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=18",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -19115,8 +19155,8 @@
       },
       {
         "name": "Pロードファラオ 〜神の一撃〜",
-        "url": "https://nikkoso.jp/pachinko/?page2240=17",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=17",
+        "url": "https://nikkoso.jp/pachinko/?page2240=18",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=18",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -19125,8 +19165,8 @@
       },
       {
         "name": "CRフィーバーゴルゴ13",
-        "url": "https://nikkoso.jp/pachinko/?page2240=17",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=17",
+        "url": "https://nikkoso.jp/pachinko/?page2240=18",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=18",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -19285,8 +19325,8 @@
       },
       {
         "name": "CR緋弾のアリアAA JPH",
-        "url": "https://nikkoso.jp/pachinko/?page2240=18",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=18",
+        "url": "https://nikkoso.jp/pachinko/?page2240=19",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=19",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -19295,8 +19335,8 @@
       },
       {
         "name": "Pスーパー海物語IN沖縄2",
-        "url": "https://nikkoso.jp/pachinko/?page2240=18",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=18",
+        "url": "https://nikkoso.jp/pachinko/?page2240=19",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=19",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -19465,8 +19505,8 @@
       },
       {
         "name": "CR大海物語4WCB",
-        "url": "https://nikkoso.jp/pachinko/?page2240=19",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=19",
+        "url": "https://nikkoso.jp/pachinko/?page2240=20",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=20",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -19475,8 +19515,8 @@
       },
       {
         "name": "ぱちんこ 冬のソナタ Remember",
-        "url": "https://nikkoso.jp/pachinko/?page2240=19",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=19",
+        "url": "https://nikkoso.jp/pachinko/?page2240=20",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=20",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -19635,8 +19675,8 @@
       },
       {
         "name": "CR地獄少女 宵伽FPU",
-        "url": "https://nikkoso.jp/pachinko/?page2240=20",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=20",
+        "url": "https://nikkoso.jp/pachinko/?page2240=21",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=21",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -19645,8 +19685,8 @@
       },
       {
         "name": "CRアントニオ猪木 打てばわかるさ！ありがとぉー！！！",
-        "url": "https://nikkoso.jp/pachinko/?page2240=20",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=20",
+        "url": "https://nikkoso.jp/pachinko/?page2240=21",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=21",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -19805,8 +19845,8 @@
       },
       {
         "name": "フィーバー戦姫絶唱シンフォギア",
-        "url": "https://nikkoso.jp/pachinko/?page2240=21",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=21",
+        "url": "https://nikkoso.jp/pachinko/?page2240=22",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=22",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -19815,8 +19855,8 @@
       },
       {
         "name": "CR魔法先生ネギま!",
-        "url": "https://nikkoso.jp/pachinko/?page2240=21",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=21",
+        "url": "https://nikkoso.jp/pachinko/?page2240=22",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=22",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -19985,8 +20025,8 @@
       },
       {
         "name": "CR豊丸とソフトオンデマンドの最新作",
-        "url": "https://nikkoso.jp/pachinko/?page2240=22",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=22",
+        "url": "https://nikkoso.jp/pachinko/?page2240=23",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=23",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -19995,8 +20035,8 @@
       },
       {
         "name": "CRシルバーダイヤモンド",
-        "url": "https://nikkoso.jp/pachinko/?page2240=22",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=22",
+        "url": "https://nikkoso.jp/pachinko/?page2240=23",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=23",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -20005,8 +20045,8 @@
       },
       {
         "name": "CR SUPER電役ドラゴン伝説",
-        "url": "https://nikkoso.jp/pachinko/?page2240=22",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=22",
+        "url": "https://nikkoso.jp/pachinko/?page2240=23",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=23",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -20165,8 +20205,8 @@
       },
       {
         "name": "ぱちんこ 水戸黄門Ⅲ",
-        "url": "https://nikkoso.jp/pachinko/?page2240=23",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=23",
+        "url": "https://nikkoso.jp/pachinko/?page2240=24",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=24",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -20175,8 +20215,8 @@
       },
       {
         "name": "CR魔法少女リリカルなのはMBA",
-        "url": "https://nikkoso.jp/pachinko/?page2240=23",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=23",
+        "url": "https://nikkoso.jp/pachinko/?page2240=24",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=24",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -20185,8 +20225,8 @@
       },
       {
         "name": "CRドロンボーMTA",
-        "url": "https://nikkoso.jp/pachinko/?page2240=23",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=23",
+        "url": "https://nikkoso.jp/pachinko/?page2240=24",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=24",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -20345,8 +20385,8 @@
       },
       {
         "name": "フィーバーバニー&バニー",
-        "url": "https://nikkoso.jp/pachinko/?page2240=24",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=24",
+        "url": "https://nikkoso.jp/pachinko/?page2240=25",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=25",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -20355,8 +20395,8 @@
       },
       {
         "name": "CR牙狼闇を照らす者",
-        "url": "https://nikkoso.jp/pachinko/?page2240=24",
-        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=24",
+        "url": "https://nikkoso.jp/pachinko/?page2240=25",
+        "evidenceUrl": "https://nikkoso.jp/pachinko/?page2240=25",
         "modelNames": [],
         "kind": "pachinko",
         "makerKeys": [
@@ -20381,6 +20421,16 @@
         "kind": "pachinko",
         "makerKeys": [
           "藤商事"
+        ]
+      },
+      {
+        "name": "Lゾン100TE",
+        "url": "https://nikkoso.jp/slot/",
+        "evidenceUrl": "https://nikkoso.jp/slot/",
+        "modelNames": [],
+        "kind": "pachislot",
+        "makerKeys": [
+          "サンスリー"
         ]
       },
       {
@@ -20575,8 +20625,8 @@
       },
       {
         "name": "スマスロとある魔術の禁書目録",
-        "url": "https://nikkoso.jp/slot/",
-        "evidenceUrl": "https://nikkoso.jp/slot/",
+        "url": "https://nikkoso.jp/slot/?page2238=2",
+        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=2",
         "modelNames": [],
         "kind": "pachislot",
         "makerKeys": [
@@ -20775,8 +20825,8 @@
       },
       {
         "name": "S咲-Saki-",
-        "url": "https://nikkoso.jp/slot/?page2238=2",
-        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=2",
+        "url": "https://nikkoso.jp/slot/?page2238=3",
+        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=3",
         "modelNames": [],
         "kind": "pachislot",
         "makerKeys": [
@@ -20975,8 +21025,8 @@
       },
       {
         "name": "ぱちスロ ウルトラセブン",
-        "url": "https://nikkoso.jp/slot/?page2238=3",
-        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=3",
+        "url": "https://nikkoso.jp/slot/?page2238=4",
+        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=4",
         "modelNames": [],
         "kind": "pachislot",
         "makerKeys": [
@@ -21175,8 +21225,8 @@
       },
       {
         "name": "パチスロ 戦姫絶唱シンフォギア",
-        "url": "https://nikkoso.jp/slot/?page2238=4",
-        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=4",
+        "url": "https://nikkoso.jp/slot/?page2238=5",
+        "evidenceUrl": "https://nikkoso.jp/slot/?page2238=5",
         "modelNames": [],
         "kind": "pachislot",
         "makerKeys": [
@@ -21185,6 +21235,6 @@
       }
     ],
     "status": "fresh",
-    "fetchedAt": "2026-12-27T10:33:43.197239+00:00"
+    "fetchedAt": "2026-12-28T12:04:08.247392+00:00"
   }
 }
