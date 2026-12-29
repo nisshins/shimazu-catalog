@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-28T12:04:10.230582+00:00",
+  "checkedAt": "2026-12-29T11:21:04.052804+00:00",
   "bootstrap": false,
   "noticeRefreshSucceeded": true,
   "nameRefreshSucceeded": true,
@@ -24,9 +24,7 @@
   ],
   "newModels": [],
   "newlyNamed": [],
-  "renamed": [
-    "notice-c9e4cfad8fbf6ee779b1e6d2"
-  ],
+  "renamed": [],
   "pending": [
     "notice-9034e6d22d541f28a728fc76",
     "notice-6b3044e342f7912248d8309f",
@@ -219,7 +217,7 @@
   "counts": {
     "newModels": 0,
     "newlyNamed": 0,
-    "renamed": 1,
+    "renamed": 0,
     "pending": 100,
     "cachedNames": 85
   }
